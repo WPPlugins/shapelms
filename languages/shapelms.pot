@@ -1,0 +1,5939 @@
+# Copyright (C) 2026 ShapeKode
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ShapeLMS 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/shapelms\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-15T10:55:09+01:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: shapelms\n"
+
+#. Plugin Name of the plugin
+#: shapelms.php
+#: includes/Admin/Menu.php:79
+#: includes/Admin/Menu.php:80
+#: includes/Blocks/Blocks.php:80
+#: includes/Modules/Elementor/Module.php:73
+msgid "ShapeLMS"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: shapelms.php
+msgid "https://shapekode.com/"
+msgstr ""
+
+#. Description of the plugin
+#: shapelms.php
+msgid "A fast, modern learning management system for WordPress. Build courses, lessons and quizzes, enroll students and sell courses."
+msgstr ""
+
+#. Author of the plugin
+#: shapelms.php
+msgid "ShapeKode"
+msgstr ""
+
+#. Author URI of the plugin
+#: shapelms.php
+msgid "https://profiles.wordpress.org/shapekode22/"
+msgstr ""
+
+#: includes/Admin/Menu.php:38
+#: includes/Core/Pages.php:27
+#: templates/dashboard.php:28
+#: templates/learn.php:75
+#: assets/build/admin.js:1
+msgid "Dashboard"
+msgstr ""
+
+#: includes/Admin/Menu.php:39
+#: includes/Modules/Elementor/Widgets/CourseGrid.php:64
+#: templates/archive-course.php:35
+#: templates/dashboard/orders.php:37
+#: assets/build/admin.js:1
+#: assets/build/admin.js:17
+#: assets/build/admin.js:28
+#: assets/build/blocks.js:1
+msgid "Courses"
+msgstr ""
+
+#: includes/Admin/Menu.php:40
+#: includes/Modules/Instructors/Module.php:74
+#: templates/dashboard/instructor-courses.php:37
+#: templates/dashboard/instructor-students.php:37
+#: templates/parts/enroll-box.php:147
+#: assets/build/admin.js:1
+#: assets/build/admin.js:28
+msgid "Students"
+msgstr ""
+
+#: includes/Admin/Menu.php:41
+msgid "Quiz Attempts"
+msgstr ""
+
+#: includes/Admin/Menu.php:42
+#: includes/Core/Settings.php:183
+#: assets/build/admin.js:17
+msgid "Instructors"
+msgstr ""
+
+#: includes/Admin/Menu.php:43
+#: templates/dashboard/instructor-earnings.php:44
+#: assets/build/admin.js:28
+msgid "Orders"
+msgstr ""
+
+#: includes/Admin/Menu.php:44
+#: assets/build/admin.js:1
+#: assets/build/admin.js:28
+msgid "Reports"
+msgstr ""
+
+#: includes/Admin/Menu.php:45
+#: assets/build/admin.js:28
+msgid "Modules"
+msgstr ""
+
+#: includes/Admin/Menu.php:46
+#: includes/Frontend/Dashboard.php:54
+#: templates/dashboard/settings.php:16
+#: assets/build/admin.js:28
+#: assets/build/builder.js:1
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/Menu.php:47
+#: assets/build/admin.js:28
+msgid "Tools"
+msgstr ""
+
+#: includes/Admin/Menu.php:126
+#: includes/Content/Taxonomies.php:48
+#: assets/build/admin.js:1
+#: assets/build/builder.js:1
+msgid "Categories"
+msgstr ""
+
+#: includes/Admin/Menu.php:129
+#: includes/Content/Taxonomies.php:76
+#: assets/build/builder.js:1
+msgid "Tags"
+msgstr ""
+
+#: includes/Api/CoursesController.php:368
+msgid "Only the course author can change its instructors."
+msgstr ""
+
+#: includes/Api/CoursesController.php:515
+msgid "You cannot publish courses, so you cannot make this one private."
+msgstr ""
+
+#: includes/Api/CoursesController.php:527
+msgid "Enter a password of up to 255 characters."
+msgstr ""
+
+#: includes/Api/CoursesController.php:531
+msgid "Unknown visibility."
+msgstr ""
+
+#: includes/Api/CoursesController.php:559
+msgid "You cannot publish courses, so you cannot schedule this one."
+msgstr ""
+
+#: includes/Api/CoursesController.php:564
+msgid "Choose a date and time in the future."
+msgstr ""
+
+#: includes/Api/CoursesController.php:695
+msgid "Invalid product."
+msgstr ""
+
+#: includes/Api/CoursesController.php:701
+msgid "You are not allowed to use this product."
+msgstr ""
+
+#: includes/Api/CoursesController.php:707
+msgid "This product is already linked to another course."
+msgstr ""
+
+#: includes/Api/CurriculumController.php:151
+#: includes/Modules/Announcements/Admin.php:337
+#: includes/Modules/Announcements/Module.php:256
+#: includes/Services/EnrollmentService.php:145
+msgid "Course not found."
+msgstr ""
+
+#: includes/Api/CurriculumController.php:229
+msgid "Topic not found."
+msgstr ""
+
+#: includes/Api/ModulesController.php:101
+msgid "Module not found."
+msgstr ""
+
+#: includes/Api/OrdersController.php:375
+msgid "Write a note first."
+msgstr ""
+
+#: includes/Api/QuestionsController.php:116
+#: includes/Services/QuizService.php:201
+msgid "Quiz not found."
+msgstr ""
+
+#: includes/Api/RestController.php:68
+msgid "You must be logged in."
+msgstr ""
+
+#: includes/Api/RestController.php:132
+#: includes/Modules/Announcements/Admin.php:317
+#: includes/Modules/Announcements/Admin.php:340
+#: includes/Modules/QA/Admin.php:446
+#: includes/Modules/QA/Module.php:315
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: includes/Api/RestController.php:142
+#: includes/Modules/QA/Module.php:309
+msgid "Not found."
+msgstr ""
+
+#: includes/Blocks/Blocks.php:190
+msgid "No courses found."
+msgstr ""
+
+#: includes/Content/Curriculum.php:47
+#: includes/Content/PostTypes.php:142
+#: assets/build/builder.js:1
+msgid "Lesson"
+msgstr ""
+
+#: includes/Content/Curriculum.php:49
+#: assets/build/builder.js:1
+msgid "+ Lesson"
+msgstr ""
+
+#: includes/Content/Curriculum.php:50
+#: assets/build/builder.js:1
+msgid "Edit lesson"
+msgstr ""
+
+#: includes/Content/Curriculum.php:54
+#: includes/Content/PostTypes.php:160
+#: includes/Modules/Privacy/Module.php:148
+#: templates/dashboard/quizzes.php:32
+#: assets/build/admin.js:5
+#: assets/build/builder.js:1
+msgid "Quiz"
+msgstr ""
+
+#: includes/Content/Curriculum.php:56
+#: assets/build/builder.js:1
+msgid "+ Quiz"
+msgstr ""
+
+#: includes/Content/Curriculum.php:57
+#: assets/build/builder.js:1
+msgid "Edit quiz"
+msgstr ""
+
+#: includes/Content/PostTypes.php:76
+msgctxt "post type general name"
+msgid "Courses"
+msgstr ""
+
+#: includes/Content/PostTypes.php:77
+msgctxt "post type singular name"
+msgid "Course"
+msgstr ""
+
+#: includes/Content/PostTypes.php:78
+msgid "Add New"
+msgstr ""
+
+#: includes/Content/PostTypes.php:79
+msgid "Add New Course"
+msgstr ""
+
+#: includes/Content/PostTypes.php:80
+msgid "Edit Course"
+msgstr ""
+
+#: includes/Content/PostTypes.php:81
+msgid "New Course"
+msgstr ""
+
+#: includes/Content/PostTypes.php:82
+msgid "View Course"
+msgstr ""
+
+#: includes/Content/PostTypes.php:83
+msgid "Search Courses"
+msgstr ""
+
+#: includes/Content/PostTypes.php:84
+#: templates/archive-course.php:114
+msgid "No courses found"
+msgstr ""
+
+#: includes/Content/PostTypes.php:85
+msgid "No courses found in Trash"
+msgstr ""
+
+#: includes/Content/PostTypes.php:86
+msgid "All Courses"
+msgstr ""
+
+#: includes/Content/PostTypes.php:87
+msgid "Course Archives"
+msgstr ""
+
+#: includes/Content/PostTypes.php:127
+msgid "Topics"
+msgstr ""
+
+#: includes/Content/PostTypes.php:128
+#: assets/build/admin.js:1
+msgid "Topic"
+msgstr ""
+
+#: includes/Content/PostTypes.php:141
+#: templates/parts/enroll-box.php:142
+msgid "Lessons"
+msgstr ""
+
+#: includes/Content/PostTypes.php:159
+#: templates/parts/enroll-box.php:143
+msgid "Quizzes"
+msgstr ""
+
+#: includes/Content/PostTypes.php:177
+#: templates/parts/quiz-player.php:27
+msgid "Questions"
+msgstr ""
+
+#: includes/Content/PostTypes.php:178
+#: assets/build/admin.js:1
+#: assets/build/admin.js:13
+#: assets/build/builder.js:1
+msgid "Question"
+msgstr ""
+
+#: includes/Content/Taxonomies.php:42
+msgid "Course Categories"
+msgstr ""
+
+#: includes/Content/Taxonomies.php:43
+msgid "Course Category"
+msgstr ""
+
+#: includes/Content/Taxonomies.php:44
+msgid "Search Categories"
+msgstr ""
+
+#: includes/Content/Taxonomies.php:45
+msgid "All Categories"
+msgstr ""
+
+#: includes/Content/Taxonomies.php:46
+msgid "Edit Category"
+msgstr ""
+
+#: includes/Content/Taxonomies.php:47
+msgid "Add New Category"
+msgstr ""
+
+#: includes/Content/Taxonomies.php:70
+msgid "Course Tags"
+msgstr ""
+
+#: includes/Content/Taxonomies.php:71
+msgid "Course Tag"
+msgstr ""
+
+#: includes/Content/Taxonomies.php:72
+msgid "Search Tags"
+msgstr ""
+
+#: includes/Content/Taxonomies.php:73
+msgid "All Tags"
+msgstr ""
+
+#: includes/Content/Taxonomies.php:74
+msgid "Edit Tag"
+msgstr ""
+
+#: includes/Content/Taxonomies.php:75
+msgid "Add New Tag"
+msgstr ""
+
+#: includes/Core/Capabilities.php:50
+msgctxt "User role"
+msgid "Instructor"
+msgstr ""
+
+#: includes/Core/Capabilities.php:54
+msgctxt "User role"
+msgid "Student"
+msgstr ""
+
+#: includes/Core/Pages.php:31
+#: templates/checkout.php:67
+msgid "Checkout"
+msgstr ""
+
+#: includes/Core/Pages.php:35
+msgid "Cart"
+msgstr ""
+
+#: includes/Core/Pages.php:39
+msgid "Become an Instructor"
+msgstr ""
+
+#: includes/Core/Pages.php:43
+#: templates/auth/login.php:58
+#: templates/auth/register.php:68
+msgid "Sign in"
+msgstr ""
+
+#: includes/Core/Pages.php:47
+#: templates/auth/login.php:65
+#: templates/auth/register.php:19
+msgid "Sign up"
+msgstr ""
+
+#: includes/Core/Settings.php:39
+msgid "General"
+msgstr ""
+
+#: includes/Core/Settings.php:40
+msgid "Pages, course archive and data handling."
+msgstr ""
+
+#: includes/Core/Settings.php:43
+msgid "Courses per page"
+msgstr ""
+
+#: includes/Core/Settings.php:48
+msgid "How many courses the course archive shows on each page on the front end."
+msgstr ""
+
+#: includes/Core/Settings.php:51
+#: assets/build/admin.js:1
+msgid "Pagination"
+msgstr ""
+
+#: includes/Core/Settings.php:56
+msgid "Set the number of rows to be displayed per page in the admin list tables (courses, students, orders, instructors, quiz attempts)."
+msgstr ""
+
+#: includes/Core/Settings.php:59
+msgid "Course archive layout"
+msgstr ""
+
+#: includes/Core/Settings.php:63
+msgid "With filter sidebar (left)"
+msgstr ""
+
+#: includes/Core/Settings.php:64
+msgid "No sidebar, filter bar above the courses"
+msgstr ""
+
+#: includes/Core/Settings.php:66
+msgid "Where the search and filter controls appear on the course archive."
+msgstr ""
+
+#: includes/Core/Settings.php:69
+msgid "Courses per row"
+msgstr ""
+
+#: includes/Core/Settings.php:73
+msgid "2 columns"
+msgstr ""
+
+#: includes/Core/Settings.php:74
+msgid "3 columns"
+msgstr ""
+
+#: includes/Core/Settings.php:75
+msgid "4 columns"
+msgstr ""
+
+#: includes/Core/Settings.php:77
+msgid "On large screens. Smaller screens show fewer columns automatically."
+msgstr ""
+
+#: includes/Core/Settings.php:80
+msgid "Course URL slug"
+msgstr ""
+
+#: includes/Core/Settings.php:83
+msgid "Save permalinks after changing this."
+msgstr ""
+
+#: includes/Core/Settings.php:86
+msgid "Dashboard page"
+msgstr ""
+
+#: includes/Core/Settings.php:91
+msgid "Checkout page"
+msgstr ""
+
+#: includes/Core/Settings.php:96
+msgid "Cart page"
+msgstr ""
+
+#: includes/Core/Settings.php:101
+msgid "Instructor registration page"
+msgstr ""
+
+#: includes/Core/Settings.php:106
+msgid "Sign in page"
+msgstr ""
+
+#: includes/Core/Settings.php:111
+msgid "Sign up page"
+msgstr ""
+
+#: includes/Core/Settings.php:116
+msgid "Allow student registration"
+msgstr ""
+
+#: includes/Core/Settings.php:119
+msgid "Lets visitors create a student account on the Sign up page. WordPress's own \"Anyone can register\" option (Settings → General) must also be on."
+msgstr ""
+
+#: includes/Core/Settings.php:122
+msgid "Sign in / Sign up page layout"
+msgstr ""
+
+#: includes/Core/Settings.php:126
+msgid "Standalone (site logo, form, no theme header)"
+msgstr ""
+
+#: includes/Core/Settings.php:127
+msgid "Inside the theme layout"
+msgstr ""
+
+#: includes/Core/Settings.php:129
+msgid "Standalone gives a clean, focused page on any theme. Choose the theme layout to keep your header and footer."
+msgstr ""
+
+#: includes/Core/Settings.php:132
+msgid "Use the Sign in page for all login links"
+msgstr ""
+
+#: includes/Core/Settings.php:135
+msgid "Theme and WordPress login, registration and lost-password links point to the ShapeLMS pages instead of wp-login.php. Administrators can still open wp-login.php directly."
+msgstr ""
+
+#: includes/Core/Settings.php:138
+msgid "Delete all data on uninstall"
+msgstr ""
+
+#: includes/Core/Settings.php:141
+msgid "Removes courses, enrollments, progress and orders when the plugin is deleted."
+msgstr ""
+
+#: includes/Core/Settings.php:146
+msgid "Courses & learning"
+msgstr ""
+
+#: includes/Core/Settings.php:147
+msgid "How students learn and complete courses."
+msgstr ""
+
+#: includes/Core/Settings.php:150
+msgid "Enable course reviews"
+msgstr ""
+
+#: includes/Core/Settings.php:155
+msgid "Enable course Q&A"
+msgstr ""
+
+#: includes/Core/Settings.php:160
+msgid "Enable wishlist"
+msgstr ""
+
+#: includes/Core/Settings.php:165
+msgid "Go to the next lesson after completing one"
+msgstr ""
+
+#: includes/Core/Settings.php:170
+msgid "Require passing all quizzes to complete a course"
+msgstr ""
+
+#: includes/Core/Settings.php:175
+msgid "Sequential learning"
+msgstr ""
+
+#: includes/Core/Settings.php:178
+msgid "Lock each lesson and quiz until the previous one is completed. Each course can override this in its builder settings."
+msgstr ""
+
+#: includes/Core/Settings.php:184
+msgid "Instructor registration and permissions."
+msgstr ""
+
+#: includes/Core/Settings.php:187
+msgid "Allow instructor registration"
+msgstr ""
+
+#: includes/Core/Settings.php:192
+msgid "Require admin approval for new instructors"
+msgstr ""
+
+#: includes/Core/Settings.php:197
+msgid "Instructors can publish courses without review"
+msgstr ""
+
+#: includes/Core/Settings.php:200
+msgid "When off, instructor courses are submitted as pending for an admin to publish."
+msgstr ""
+
+#: includes/Core/Settings.php:203
+msgid "Instructors can trash their courses"
+msgstr ""
+
+#: includes/Core/Settings.php:206
+msgid "Only the course author can trash a course; co-instructors never can."
+msgstr ""
+
+#: includes/Core/Settings.php:211
+#: assets/build/admin.js:1
+msgid "Selling"
+msgstr ""
+
+#: includes/Core/Settings.php:212
+msgid "Choose how paid courses are sold."
+msgstr ""
+
+#: includes/Core/Settings.php:215
+msgid "Commerce engine"
+msgstr ""
+
+#: includes/Core/Settings.php:219
+#: assets/build/admin.js:1
+msgid "Native Checkout"
+msgstr ""
+
+#: includes/Core/Settings.php:220
+#: includes/Modules/WooCommerce/Module.php:62
+#: assets/build/admin.js:1
+#: assets/build/builder.js:1
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/Core/Settings.php:224
+msgid "Enable \"Buy Now\" button"
+msgstr ""
+
+#: includes/Core/Settings.php:227
+msgid "Allow users to purchase courses directly without adding them to the cart. When off, the course page shows \"Add to cart\" instead."
+msgstr ""
+
+#: includes/Core/Settings.php:230
+msgid "Complete paid WooCommerce course orders automatically"
+msgstr ""
+
+#: includes/Core/Settings.php:233
+msgid "Students get access as soon as an online payment goes through. Cash on delivery, bank transfer and check orders still wait until you mark them completed."
+msgstr ""
+
+#: includes/Core/Settings.php:236
+msgid "Redirect to courses after a completed WooCommerce order"
+msgstr ""
+
+#: includes/Core/Settings.php:239
+msgid "Students go from the order received page to their courses in the dashboard. Orders that are not completed yet stay on the order received page."
+msgstr ""
+
+#: includes/Core/Settings.php:242
+#: assets/build/admin.js:1
+msgid "Currency"
+msgstr ""
+
+#: includes/Core/Settings.php:248
+msgid "Currency symbol position"
+msgstr ""
+
+#: includes/Core/Settings.php:252
+msgid "Left ($99)"
+msgstr ""
+
+#: includes/Core/Settings.php:253
+msgid "Right (99$)"
+msgstr ""
+
+#: includes/Core/Settings.php:254
+msgid "Left with space ($ 99)"
+msgstr ""
+
+#: includes/Core/Settings.php:255
+msgid "Right with space (99 $)"
+msgstr ""
+
+#: includes/Core/Settings.php:259
+msgid "Decimals"
+msgstr ""
+
+#: includes/Core/Settings.php:266
+msgid "Enable Stripe"
+msgstr ""
+
+#: includes/Core/Settings.php:274
+msgid "Test mode"
+msgstr ""
+
+#: includes/Core/Settings.php:275
+#: assets/build/admin.js:1
+msgid "Test"
+msgstr ""
+
+#: includes/Core/Settings.php:281
+msgid "Use your test keys (pk_test_ / sk_test_). No real money is charged. Turn this off and paste your live keys when you are ready to sell."
+msgstr ""
+
+#: includes/Core/Settings.php:284
+msgid "Publishable key"
+msgstr ""
+
+#: includes/Core/Settings.php:293
+msgid "Secret key"
+msgstr ""
+
+#: includes/Core/Settings.php:302
+msgid "Webhook signing secret"
+msgstr ""
+
+#: includes/Core/Settings.php:309
+msgid "Paste the secret that starts with whsec_, not the URL. Stripe shows it after you add the webhook URL above."
+msgstr ""
+
+#: includes/Core/Settings.php:312
+msgid "Enable PayPal"
+msgstr ""
+
+#: includes/Core/Settings.php:320
+msgid "Sandbox mode"
+msgstr ""
+
+#: includes/Core/Settings.php:321
+msgid "Sandbox"
+msgstr ""
+
+#: includes/Core/Settings.php:327
+msgid "Use the credentials of a PayPal sandbox app. Turn this off and paste your live app credentials when you are ready to sell."
+msgstr ""
+
+#: includes/Core/Settings.php:330
+msgid "Client ID"
+msgstr ""
+
+#: includes/Core/Settings.php:338
+msgid "Secret"
+msgstr ""
+
+#: includes/Core/Settings.php:346
+msgid "Webhook ID"
+msgstr ""
+
+#: includes/Core/Settings.php:352
+msgid "Add the webhook URL above to your PayPal app, then paste the webhook ID PayPal shows. Subscribe to Checkout order approved and Payment capture completed, pending, denied, declined, refunded and reversed. Delayed payments and refunds are only processed when this is set."
+msgstr ""
+
+#: includes/Core/Settings.php:355
+msgid "Enable direct bank transfer"
+msgstr ""
+
+#: includes/Core/Settings.php:363
+#: includes/Core/Settings.php:403
+#: includes/Modules/Elementor/Widgets/CourseGrid.php:106
+#: templates/dashboard/announcements.php:38
+#: assets/build/admin.js:1
+#: assets/build/blocks.js:1
+#: assets/build/builder.js:1
+msgid "Title"
+msgstr ""
+
+#: includes/Core/Settings.php:368
+msgid "The name students see at checkout. Leave empty to use \"Direct bank transfer\"."
+msgstr ""
+
+#: includes/Core/Settings.php:371
+#: includes/Core/Settings.php:411
+#: templates/single-course.php:143
+#: assets/build/builder.js:1
+msgid "Description"
+msgstr ""
+
+#: includes/Core/Settings.php:378
+#: assets/build/builder.js:1
+msgid "Instructions"
+msgstr ""
+
+#: includes/Core/Settings.php:383
+msgid "Shown on the order page and in the email."
+msgstr ""
+
+#: includes/Core/Settings.php:386
+msgid "Bank account details"
+msgstr ""
+
+#: includes/Core/Settings.php:392
+msgid "Bank name, account name, account number and so on. Shown on the order page and in the email."
+msgstr ""
+
+#: includes/Core/Settings.php:395
+msgid "Enable cash on delivery"
+msgstr ""
+
+#: includes/Core/Settings.php:408
+msgid "The name students see at checkout. Leave empty to use \"Cash on delivery\"."
+msgstr ""
+
+#: includes/Core/Settings.php:418
+msgid "Terms and conditions page"
+msgstr ""
+
+#: includes/Core/Settings.php:421
+msgid "When set, students must accept this page at checkout."
+msgstr ""
+
+#: includes/Core/Settings.php:427
+msgid "Stripe"
+msgstr ""
+
+#: includes/Core/Settings.php:428
+msgid "Cards, Apple Pay and Google Pay. Students get access as soon as the payment succeeds."
+msgstr ""
+
+#: includes/Core/Settings.php:432
+#: assets/build/admin.js:1
+msgid "Get your API keys"
+msgstr ""
+
+#: includes/Core/Settings.php:437
+#: includes/Modules/Checkout/PayPalGateway.php:38
+msgid "PayPal"
+msgstr ""
+
+#: includes/Core/Settings.php:438
+msgid "PayPal balance, cards and Pay Later through PayPal Checkout."
+msgstr ""
+
+#: includes/Core/Settings.php:442
+msgid "Get your app credentials"
+msgstr ""
+
+#: includes/Core/Settings.php:447
+#: includes/Modules/Checkout/BacsGateway.php:38
+msgid "Direct bank transfer"
+msgstr ""
+
+#: includes/Core/Settings.php:448
+msgid "Students pay into your bank account. You complete the order in Orders to give access."
+msgstr ""
+
+#: includes/Core/Settings.php:454
+#: includes/Modules/Checkout/CodGateway.php:38
+msgid "Cash on delivery"
+msgstr ""
+
+#: includes/Core/Settings.php:455
+msgid "Students pay in person. You complete the order in Orders to give access."
+msgstr ""
+
+#: includes/Core/Settings.php:463
+msgid "Emails"
+msgstr ""
+
+#: includes/Core/Settings.php:464
+msgid "Sender details and which notifications are sent."
+msgstr ""
+
+#: includes/Core/Settings.php:467
+msgid "From name"
+msgstr ""
+
+#: includes/Core/Settings.php:472
+msgid "From email"
+msgstr ""
+
+#: includes/Core/Settings.php:477
+msgid "Footer text"
+msgstr ""
+
+#: includes/Core/Settings.php:484
+msgid "Design"
+msgstr ""
+
+#: includes/Core/Settings.php:485
+msgid "Colors used by the course pages, player and dashboard."
+msgstr ""
+
+#: includes/Core/Settings.php:488
+msgid "Primary color"
+msgstr ""
+
+#: includes/Core/Settings.php:493
+msgid "Corner radius (px)"
+msgstr ""
+
+#: includes/Frontend/Auth.php:275
+#: includes/Modules/Instructors/Module.php:100
+msgid "Security check failed. Please try again."
+msgstr ""
+
+#: includes/Frontend/Auth.php:393
+msgid "Too many failed attempts. Please wait 15 minutes and try again."
+msgstr ""
+
+#: includes/Frontend/Auth.php:414
+msgid "The username, email or password is incorrect."
+msgstr ""
+
+#: includes/Frontend/Auth.php:449
+#: includes/Modules/Instructors/Module.php:123
+msgid "Registration is closed."
+msgstr ""
+
+#: includes/Frontend/Auth.php:461
+msgid "Too many sign-up attempts. Please try again later."
+msgstr ""
+
+#: includes/Frontend/Auth.php:509
+msgid "Please enter your username or email address."
+msgstr ""
+
+#: includes/Frontend/Auth.php:517
+msgid "Too many requests. Please try again in a few minutes."
+msgstr ""
+
+#: includes/Frontend/Auth.php:547
+msgid "The reset email could not be sent. Please try again later."
+msgstr ""
+
+#: includes/Frontend/Auth.php:579
+msgid "This reset link is invalid or has expired. Please request a new one."
+msgstr ""
+
+#: includes/Frontend/Auth.php:585
+#: includes/Frontend/Auth.php:632
+#: includes/Modules/Instructors/Module.php:138
+msgid "Password must be at least 8 characters."
+msgstr ""
+
+#: includes/Frontend/Auth.php:587
+#: includes/Frontend/Auth.php:634
+msgid "The passwords do not match."
+msgstr ""
+
+#: includes/Frontend/Auth.php:620
+msgid "Please choose a username (letters and numbers only)."
+msgstr ""
+
+#: includes/Frontend/Auth.php:622
+msgid "That username is already taken."
+msgstr ""
+
+#: includes/Frontend/Auth.php:624
+msgid "That username is not allowed."
+msgstr ""
+
+#: includes/Frontend/Auth.php:627
+#: includes/Modules/Instructors/Module.php:133
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/Frontend/Auth.php:629
+msgid "An account with this email already exists. Please sign in instead."
+msgstr ""
+
+#: includes/Frontend/Dashboard.php:30
+msgid "Overview"
+msgstr ""
+
+#: includes/Frontend/Dashboard.php:36
+#: templates/dashboard/courses.php:29
+msgid "My learning"
+msgstr ""
+
+#: includes/Frontend/Dashboard.php:42
+#: includes/Modules/Privacy/Module.php:144
+#: templates/dashboard/overview.php:44
+#: templates/dashboard/quizzes.php:26
+#: assets/build/admin.js:5
+msgid "Quiz attempts"
+msgstr ""
+
+#: includes/Frontend/Dashboard.php:48
+#: templates/dashboard/profile.php:18
+msgid "Profile"
+msgstr ""
+
+#: includes/Frontend/Dashboard.php:141
+msgid "Learning"
+msgstr ""
+
+#: includes/Frontend/Dashboard.php:142
+msgid "Teaching"
+msgstr ""
+
+#: includes/Frontend/Dashboard.php:143
+#: templates/dashboard/settings.php:19
+msgid "Account"
+msgstr ""
+
+#: includes/Frontend/VideoEmbed.php:82
+#: assets/build/builder.js:1
+msgid "Video"
+msgstr ""
+
+#. translators: 1: hours, 2: minutes
+#: includes/functions.php:175
+#, php-format
+msgid "%1$dh %2$dm"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/functions.php:179
+#, php-format
+msgid "%dm"
+msgstr ""
+
+#: includes/Modules/Announcements/Admin.php:52
+#: includes/Modules/Announcements/Module.php:42
+#: includes/Modules/Announcements/Module.php:77
+#: includes/Modules/Announcements/Module.php:328
+#: templates/dashboard/announcements.php:24
+#: templates/parts/announcements.php:21
+#: assets/build/admin.js:17
+msgid "Announcements"
+msgstr ""
+
+#: includes/Modules/Announcements/Admin.php:314
+msgid "Announcement not found."
+msgstr ""
+
+#: includes/Modules/Announcements/Module.php:51
+msgid "Instructors post course announcements that enrolled students see and receive by email."
+msgstr ""
+
+#: includes/Modules/Announcements/Module.php:78
+#: assets/build/admin.js:17
+msgid "Announcement"
+msgstr ""
+
+#: includes/Modules/Checkout/BacsGateway.php:58
+msgid "Pay directly into our bank account and use your order number as the reference. You get access once the money arrives."
+msgstr ""
+
+#: includes/Modules/Checkout/CodGateway.php:58
+msgid "Pay in cash. You get access to the course once we receive your payment."
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:59
+msgid "ShapeLMS checkout"
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:68
+msgid "Built-in checkout for one-time course payments with Stripe, PayPal, cash on delivery and bank transfer."
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:183
+msgid "First name"
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:184
+msgid "Last name"
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:185
+#: templates/auth/register.php:49
+#: templates/instructor-register.php:60
+msgid "Email"
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:186
+msgid "Phone"
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:187
+msgid "Country"
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:188
+msgid "State"
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:189
+msgid "City"
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:190
+msgid "Postcode / ZIP"
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:191
+msgid "Address"
+msgstr ""
+
+#. translators: %s: field label
+#: includes/Modules/Checkout/Module.php:232
+#, php-format
+msgid "%s is required."
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:241
+msgid "Enter a valid email address."
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:246
+msgid "Please accept the terms and conditions."
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:401
+#: includes/Modules/WooCommerce/Module.php:328
+msgid "View order"
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:404
+#: includes/Modules/Checkout/Module.php:658
+#: includes/Modules/WooCommerce/Module.php:337
+msgid "View cart"
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:404
+#: includes/Modules/WooCommerce/Module.php:337
+msgid "Add to cart"
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:647
+#: templates/cart.php:17
+msgid "The cart is not available."
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:681
+#: templates/checkout.php:17
+msgid "Checkout is not available."
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:688
+#: includes/Modules/Checkout/Module.php:773
+msgid "Payment method not available."
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:757
+#: includes/Services/OrderService.php:448
+#: includes/Services/OrderService.php:514
+msgid "Order not found."
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:768
+msgid "This order can no longer be paid."
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:812
+msgid "Unknown gateway."
+msgstr ""
+
+#: includes/Modules/Checkout/Module.php:915
+#: templates/dashboard/orders.php:30
+msgid "Purchases"
+msgstr ""
+
+#: includes/Modules/Checkout/OfflineGateway.php:63
+msgid "This order is completed by the site owner after the payment arrives."
+msgstr ""
+
+#: includes/Modules/Checkout/OfflineGateway.php:73
+msgid "This payment method has no webhook."
+msgstr ""
+
+#: includes/Modules/Checkout/PayPalGateway.php:119
+msgid "Could not authenticate with PayPal. Check your credentials."
+msgstr ""
+
+#: includes/Modules/Checkout/PayPalGateway.php:166
+msgid "PayPal error."
+msgstr ""
+
+#: includes/Modules/Checkout/PayPalGateway.php:186
+msgid "PayPal declined this payment method. Please try again with another one."
+msgstr ""
+
+#: includes/Modules/Checkout/PayPalGateway.php:189
+msgid "The payment was not approved in PayPal. Please try again."
+msgstr ""
+
+#. translators: 1: order id, 2: site name
+#: includes/Modules/Checkout/PayPalGateway.php:211
+#: includes/Modules/Checkout/StripeGateway.php:162
+#, php-format
+msgid "Order #%1$d on %2$s"
+msgstr ""
+
+#: includes/Modules/Checkout/PayPalGateway.php:246
+#: includes/Modules/Checkout/StripeGateway.php:205
+msgid "Payment does not belong to this order."
+msgstr ""
+
+#: includes/Modules/Checkout/PayPalGateway.php:261
+#: includes/Modules/Checkout/PayPalGateway.php:275
+#: includes/Modules/Checkout/PayPalGateway.php:280
+#: includes/Modules/Checkout/StripeGateway.php:209
+msgid "Payment has not completed yet."
+msgstr ""
+
+#: includes/Modules/Checkout/PayPalGateway.php:284
+msgid "PayPal did not accept this payment."
+msgstr ""
+
+#: includes/Modules/Checkout/PayPalGateway.php:288
+msgid "Payment amount does not match the order."
+msgstr ""
+
+#: includes/Modules/Checkout/PayPalGateway.php:306
+#: includes/Modules/Checkout/StripeGateway.php:286
+msgid "Invalid payload."
+msgstr ""
+
+#: includes/Modules/Checkout/PayPalGateway.php:325
+#: includes/Modules/Checkout/StripeGateway.php:281
+msgid "Invalid signature."
+msgstr ""
+
+#: includes/Modules/Checkout/StripeGateway.php:40
+msgid "Card (Stripe)"
+msgstr ""
+
+#: includes/Modules/Checkout/StripeGateway.php:118
+msgid "Unexpected response from Stripe."
+msgstr ""
+
+#: includes/Modules/Checkout/StripeGateway.php:122
+msgid "Stripe error."
+msgstr ""
+
+#: includes/Modules/Checkout/StripeGateway.php:195
+msgid "Invalid payment reference."
+msgstr ""
+
+#: includes/Modules/Checkout/StripeGateway.php:213
+msgid "Payment does not match the order."
+msgstr ""
+
+#: includes/Modules/Checkout/StripeGateway.php:252
+msgid "Webhook not configured."
+msgstr ""
+
+#: includes/Modules/Checkout/StripeGateway.php:264
+msgid "Invalid signature header."
+msgstr ""
+
+#: includes/Modules/Checkout/StripeGateway.php:269
+msgid "Signature timestamp out of range."
+msgstr ""
+
+#: includes/Modules/Elementor/Module.php:36
+msgid "Elementor widgets"
+msgstr ""
+
+#: includes/Modules/Elementor/Module.php:45
+msgid "Course grid, enroll button and curriculum widgets for Elementor."
+msgstr ""
+
+#: includes/Modules/Elementor/Widgets/CourseGrid.php:37
+msgid "Course Grid"
+msgstr ""
+
+#: includes/Modules/Elementor/Widgets/CourseGrid.php:69
+#: assets/build/blocks.js:1
+msgid "Number of courses"
+msgstr ""
+
+#: includes/Modules/Elementor/Widgets/CourseGrid.php:79
+#: assets/build/blocks.js:1
+msgid "Columns"
+msgstr ""
+
+#: includes/Modules/Elementor/Widgets/CourseGrid.php:92
+#: assets/build/blocks.js:1
+msgid "Category slug"
+msgstr ""
+
+#: includes/Modules/Elementor/Widgets/CourseGrid.php:95
+msgid "Leave empty for all categories."
+msgstr ""
+
+#: includes/Modules/Elementor/Widgets/CourseGrid.php:101
+#: assets/build/blocks.js:1
+msgid "Order by"
+msgstr ""
+
+#: includes/Modules/Elementor/Widgets/CourseGrid.php:105
+#: templates/parts/filters.php:52
+#: assets/build/blocks.js:1
+msgid "Newest"
+msgstr ""
+
+#: includes/Modules/Elementor/Widgets/CourseGrid.php:107
+#: templates/parts/filters.php:137
+#: templates/parts/filters.php:183
+#: assets/build/admin.js:1
+#: assets/build/blocks.js:1
+msgid "Price"
+msgstr ""
+
+#: includes/Modules/Elementor/Widgets/CourseGrid.php:108
+#: assets/build/blocks.js:1
+msgid "Popular"
+msgstr ""
+
+#: includes/Modules/Elementor/Widgets/CourseGrid.php:115
+msgid "Featured only"
+msgstr ""
+
+#: includes/Modules/Elementor/Widgets/Curriculum.php:37
+#: assets/build/blocks.js:1
+msgid "Course Curriculum"
+msgstr ""
+
+#: includes/Modules/Elementor/Widgets/Curriculum.php:64
+#: includes/Modules/Elementor/Widgets/EnrollButton.php:64
+#: includes/Modules/Privacy/Module.php:117
+#: templates/dashboard/announcements.php:30
+#: templates/dashboard/instructor-courses.php:35
+#: templates/dashboard/instructor-earnings.php:51
+#: templates/dashboard/instructor-students.php:45
+#: templates/dashboard/quizzes.php:33
+#: assets/build/admin.js:1
+#: assets/build/admin.js:13
+#: assets/build/admin.js:17
+#: assets/build/admin.js:28
+#: assets/build/blocks.js:1
+msgid "Course"
+msgstr ""
+
+#: includes/Modules/Elementor/Widgets/Curriculum.php:68
+#: includes/Modules/Elementor/Widgets/EnrollButton.php:68
+msgid "Course ID"
+msgstr ""
+
+#: includes/Modules/Elementor/Widgets/Curriculum.php:71
+#: includes/Modules/Elementor/Widgets/EnrollButton.php:71
+msgid "Leave 0 to use the current course."
+msgstr ""
+
+#: includes/Modules/Elementor/Widgets/EnrollButton.php:37
+#: assets/build/blocks.js:1
+msgid "Course Enroll Box"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:39
+msgid "Email notifications"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:48
+msgid "Sends emails on enrollment, completion, quiz results, orders and instructor approval."
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:59
+msgid "Student: enrolled in a course"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:61
+msgid "You are enrolled in {course_title}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:62
+msgid ""
+"Hi {student_name},\n"
+"\n"
+"You are now enrolled in {course_title}. Start learning here:\n"
+"{course_url}\n"
+"\n"
+"Happy learning!"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:65
+msgid "Student: completed a course"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:67
+msgid "Congratulations! You completed {course_title}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:68
+msgid ""
+"Hi {student_name},\n"
+"\n"
+"You have completed {course_title}. Well done!\n"
+"\n"
+"See your dashboard: {dashboard_url}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:71
+msgid "Student: quiz result"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:73
+msgid "Your result for {quiz_title}: {quiz_score}%"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:74
+msgid ""
+"Hi {student_name},\n"
+"\n"
+"You scored {quiz_score}% on {quiz_title} in {course_title}. Result: {quiz_result}.\n"
+"\n"
+"{course_url}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:77
+msgid "Student: order receipt"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:79
+msgid "Your order #{order_id} on {site_name}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:80
+msgid ""
+"Hi {student_name},\n"
+"\n"
+"Thanks for your purchase. Order #{order_id} for {order_total} is complete.\n"
+"\n"
+"{order_items}\n"
+"\n"
+"Go to your dashboard: {dashboard_url}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:83
+msgid "Admin: new order"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:85
+msgid "New order #{order_id} ({order_total})"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:86
+msgid ""
+"A new order was completed on {site_name}.\n"
+"\n"
+"Order #{order_id}\n"
+"Student: {student_name} ({student_email})\n"
+"Total: {order_total}\n"
+"\n"
+"{order_items}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:89
+msgid "Student: order waiting for payment"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:91
+msgid "Your order #{order_id} on {site_name} is waiting for payment"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:92
+msgid ""
+"Hi {student_name},\n"
+"\n"
+"We received order #{order_id} for {order_total}. You get access as soon as we receive your payment.\n"
+"\n"
+"{order_items}\n"
+"\n"
+"{payment_instructions}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:95
+msgid "Admin: order waiting for payment"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:97
+msgid "Order #{order_id} is waiting for payment ({order_total})"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:98
+msgid ""
+"Order #{order_id} on {site_name} is waiting for an offline payment.\n"
+"\n"
+"Student: {student_name} ({student_email})\n"
+"Total: {order_total}\n"
+"\n"
+"{order_items}\n"
+"\n"
+"Mark it completed in ShapeLMS > Orders once the money arrives. The student gets access then."
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:101
+msgid "Admin: new instructor application"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:103
+msgid "New instructor application from {student_name}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:104
+msgid ""
+"{student_name} ({student_email}) applied to become an instructor on {site_name}.\n"
+"\n"
+"Review applications: {admin_instructors_url}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:107
+msgid "Instructor: application approved"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:109
+msgid "You are now an instructor on {site_name}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:110
+msgid ""
+"Hi {student_name},\n"
+"\n"
+"Your instructor application was approved. You can create your first course here:\n"
+"{dashboard_url}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:113
+msgid "Instructor: new student enrolled"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:115
+msgid "New student in {course_title}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:116
+msgid ""
+"{student_name} enrolled in {course_title}.\n"
+"\n"
+"{course_url}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:119
+msgid "Student: course announcement"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:121
+msgid "{course_title}: {announcement_title}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:122
+msgid ""
+"Hi {student_name},\n"
+"\n"
+"A new announcement was posted in {course_title}:\n"
+"\n"
+"{announcement_title}\n"
+"\n"
+"{announcement_content}\n"
+"\n"
+"{course_url}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:168
+msgid "Subject"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:174
+msgid "Body"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:178
+msgid "Tags: {student_name} {student_email} {course_title} {course_url} {quiz_title} {quiz_score} {quiz_result} {order_id} {order_total} {order_items} {dashboard_url} {site_name}"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:261
+#: includes/Modules/Privacy/Module.php:156
+#: templates/dashboard/quizzes.php:49
+#: assets/build/admin.js:1
+#: assets/build/admin.js:5
+#: assets/js/frontend.js:397
+msgid "Passed"
+msgstr ""
+
+#: includes/Modules/Emails/Module.php:261
+#: templates/dashboard/orders.php:27
+#: templates/dashboard/quizzes.php:49
+#: assets/build/admin.js:1
+#: assets/build/admin.js:5
+#: assets/js/frontend.js:397
+msgid "Failed"
+msgstr ""
+
+#: includes/Modules/Instructors/Module.php:37
+msgid "Instructor registration"
+msgstr ""
+
+#: includes/Modules/Instructors/Module.php:46
+msgid "Front-end instructor registration with admin approval, plus instructor dashboard tabs."
+msgstr ""
+
+#: includes/Modules/Instructors/Module.php:68
+#: templates/dashboard/instructor-courses.php:27
+#: templates/instructor-register.php:31
+msgid "My courses"
+msgstr ""
+
+#: includes/Modules/Instructors/Module.php:80
+#: templates/dashboard/instructor-earnings.php:40
+msgid "Earnings"
+msgstr ""
+
+#: includes/Modules/Instructors/Module.php:104
+#: includes/Services/InstructorService.php:95
+msgid "Instructor registration is closed."
+msgstr ""
+
+#: includes/Modules/Instructors/Module.php:119
+msgid "Too many attempts. Please try again later."
+msgstr ""
+
+#: includes/Modules/Instructors/Module.php:135
+msgid "An account with this email already exists. Please log in first."
+msgstr ""
+
+#: includes/Modules/Instructors/Module.php:141
+msgid "Please enter your name."
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:40
+msgid "Privacy tools"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:49
+msgid "Adds LMS data to the WordPress personal data export and erasure tools."
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:70
+#: includes/Modules/Privacy/Module.php:85
+msgid "ShapeLMS learning data"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:113
+msgid "Course enrollments"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:121
+#: includes/Modules/Privacy/Module.php:183
+#: templates/dashboard/instructor-courses.php:36
+#: templates/dashboard/orders.php:39
+#: assets/build/admin.js:1
+#: assets/build/admin.js:13
+#: assets/build/admin.js:17
+#: assets/build/admin.js:28
+#: assets/build/builder.js:1
+msgid "Status"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:125
+#: templates/dashboard/instructor-students.php:46
+#: assets/build/admin.js:1
+msgid "Progress"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:129
+msgid "Started"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:133
+#: templates/dashboard/courses.php:36
+#: templates/dashboard/instructor-students.php:65
+#: templates/dashboard/overview.php:43
+#: templates/dashboard/parts/enrolled-card.php:38
+#: templates/learn.php:183
+#: assets/build/admin.js:1
+#: assets/build/admin.js:5
+#: assets/build/admin.js:28
+#: assets/js/frontend.js:262
+msgid "Completed"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:152
+#: templates/dashboard/quizzes.php:34
+#: templates/parts/quiz-player.php:47
+#: assets/build/admin.js:5
+msgid "Score"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:157
+msgid "Yes"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:157
+msgid "No"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:160
+#: includes/Modules/Privacy/Module.php:195
+#: templates/dashboard/orders.php:40
+#: templates/dashboard/quizzes.php:36
+#: templates/parts/quiz-player.php:49
+#: assets/build/admin.js:1
+#: assets/build/admin.js:5
+#: assets/build/admin.js:13
+#: assets/build/admin.js:17
+#: assets/build/admin.js:28
+#: assets/build/builder.js:1
+msgid "Date"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:171
+msgid "Course orders"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:175
+#: templates/dashboard/orders.php:36
+msgid "Order"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:179
+#: templates/cart.php:56
+#: templates/checkout-receipt.php:46
+#: templates/checkout.php:172
+#: templates/dashboard/orders.php:38
+#: assets/build/admin.js:1
+#: assets/build/admin.js:28
+msgid "Total"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:187
+msgid "Billing email"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:191
+msgid "IP address"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:243
+msgid "Anonymized"
+msgstr ""
+
+#: includes/Modules/Privacy/Module.php:256
+msgid "Orders were anonymized and kept for accounting."
+msgstr ""
+
+#: includes/Modules/QA/Admin.php:81
+#: includes/Modules/QA/Module.php:416
+#: assets/build/admin.js:13
+msgid "Q&A"
+msgstr ""
+
+#: includes/Modules/QA/Admin.php:440
+#: includes/Modules/QA/Module.php:260
+#: includes/Services/QuizService.php:460
+#: includes/Services/QuizService.php:702
+msgid "Question not found."
+msgstr ""
+
+#: includes/Modules/QA/Admin.php:521
+msgid "Write a reply first."
+msgstr ""
+
+#: includes/Modules/QA/Admin.php:540
+msgid "Could not post your reply."
+msgstr ""
+
+#: includes/Modules/QA/Module.php:43
+msgid "Course Q&A"
+msgstr ""
+
+#: includes/Modules/QA/Module.php:52
+msgid "Students ask questions on lessons; instructors and other students answer."
+msgstr ""
+
+#: includes/Modules/QA/Module.php:162
+#: includes/Modules/QA/Module.php:250
+#: includes/Services/ProgressService.php:107
+#: includes/Services/ProgressService.php:181
+#: includes/Services/QuizService.php:205
+#: includes/Services/QuizService.php:995
+msgid "You are not enrolled in this course."
+msgstr ""
+
+#: includes/Modules/QA/Module.php:280
+msgid "Could not post your message."
+msgstr ""
+
+#: includes/Modules/Reviews/Module.php:36
+msgid "Reviews & ratings"
+msgstr ""
+
+#: includes/Modules/Reviews/Module.php:45
+msgid "Students can rate and review courses they are enrolled in."
+msgstr ""
+
+#: includes/Modules/Reviews/ReviewService.php:103
+msgid "Only enrolled students can review this course."
+msgstr ""
+
+#: includes/Modules/Reviews/ReviewService.php:127
+msgid "Your review cannot be updated."
+msgstr ""
+
+#: includes/Modules/Reviews/ReviewService.php:153
+msgid "Could not save your review."
+msgstr ""
+
+#: includes/Modules/Wishlist/Module.php:40
+#: includes/Modules/Wishlist/Module.php:201
+#: templates/dashboard/wishlist.php:16
+msgid "Wishlist"
+msgstr ""
+
+#: includes/Modules/Wishlist/Module.php:49
+msgid "Students can save courses to a wishlist on their dashboard."
+msgstr ""
+
+#: includes/Modules/Wishlist/Module.php:186
+#: includes/Modules/Wishlist/Module.php:189
+msgid "Saved to wishlist"
+msgstr ""
+
+#: includes/Modules/Wishlist/Module.php:187
+#: includes/Modules/Wishlist/Module.php:189
+msgid "Add to wishlist"
+msgstr ""
+
+#: includes/Modules/WooCommerce/Module.php:71
+msgid "Sell courses through WooCommerce products and checkout."
+msgstr ""
+
+#: includes/Modules/WooCommerce/Module.php:132
+msgid "ShapeLMS sells courses through WooCommerce, but WooCommerce is not active. Students cannot buy paid courses until you activate it or change the commerce engine in Settings → Selling."
+msgstr ""
+
+#: includes/Modules/WooCommerce/Module.php:161
+msgid "Course order completed automatically by ShapeLMS."
+msgstr ""
+
+#: includes/Modules/WooCommerce/Module.php:253
+msgid "ShapeLMS could not enroll the buyer: this order has no customer account."
+msgstr ""
+
+#: includes/Modules/WooCommerce/Module.php:745
+msgid "Save the course with a price first."
+msgstr ""
+
+#: includes/Modules/WooCommerce/Module.php:770
+msgid "— None —"
+msgstr ""
+
+#: includes/Modules/WooCommerce/Module.php:778
+msgid "ShapeLMS course"
+msgstr ""
+
+#: includes/Modules/WooCommerce/Module.php:782
+msgid "Buyers are enrolled in this course when the order is paid."
+msgstr ""
+
+#: includes/Quiz/Types/FillBlank.php:38
+msgid "Fill in the blanks"
+msgstr ""
+
+#: includes/Quiz/Types/MultipleChoice.php:37
+msgid "Multiple choice"
+msgstr ""
+
+#: includes/Quiz/Types/ShortAnswer.php:37
+msgid "Short answer"
+msgstr ""
+
+#: includes/Quiz/Types/SingleChoice.php:37
+msgid "Single choice"
+msgstr ""
+
+#: includes/Quiz/Types/TrueFalse.php:37
+msgid "True / False"
+msgstr ""
+
+#: includes/Quiz/Types/TrueFalse.php:51
+#: assets/build/builder.js:1
+msgid "True"
+msgstr ""
+
+#: includes/Quiz/Types/TrueFalse.php:55
+#: assets/build/builder.js:1
+msgid "False"
+msgstr ""
+
+#: includes/Services/CartService.php:71
+msgid "This course is free. Enroll from its page."
+msgstr ""
+
+#: includes/Services/CartService.php:75
+msgid "You are already enrolled in this course."
+msgstr ""
+
+#. translators: %s: course title
+#: includes/Services/CartService.php:80
+#: includes/Services/OrderService.php:210
+#, php-format
+msgid "You already have an order for %s that is waiting for payment."
+msgstr ""
+
+#: includes/Services/CourseService.php:237
+#: templates/parts/filters.php:48
+#: assets/build/blocks.js:1
+msgid "Free"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:28
+msgid "US Dollar"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:29
+msgid "Euro"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:30
+msgid "Pound Sterling"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:31
+msgid "Australian Dollar"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:32
+msgid "Canadian Dollar"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:33
+msgid "Indian Rupee"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:34
+msgid "Bangladeshi Taka"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:35
+msgid "Japanese Yen"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:36
+msgid "Chinese Yuan"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:37
+msgid "Brazilian Real"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:38
+msgid "Mexican Peso"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:39
+msgid "Nigerian Naira"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:40
+msgid "South African Rand"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:41
+msgid "Singapore Dollar"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:42
+msgid "Swiss Franc"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:43
+msgid "Swedish Krona"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:44
+msgid "Norwegian Krone"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:45
+msgid "Danish Krone"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:46
+msgid "Polish Zloty"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:47
+msgid "Turkish Lira"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:48
+msgid "UAE Dirham"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:49
+msgid "Saudi Riyal"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:50
+msgid "Pakistani Rupee"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:51
+msgid "Indonesian Rupiah"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:52
+msgid "Philippine Peso"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:53
+msgid "Malaysian Ringgit"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:54
+msgid "Thai Baht"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:55
+msgid "Vietnamese Dong"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:56
+msgid "South Korean Won"
+msgstr ""
+
+#: includes/Services/CurrencyService.php:57
+msgid "New Zealand Dollar"
+msgstr ""
+
+#: includes/Services/EnrollmentService.php:141
+#: includes/Services/OrderService.php:163
+msgid "User not found."
+msgstr ""
+
+#: includes/Services/EnrollmentService.php:184
+#: templates/parts/enroll-box.php:100
+msgid "This course is full."
+msgstr ""
+
+#. translators: %s: course titles
+#: includes/Services/EnrollmentService.php:194
+#, php-format
+msgid "Complete these courses first: %s"
+msgstr ""
+
+#: includes/Services/EnrollmentService.php:223
+msgid "Could not enroll the user."
+msgstr ""
+
+#: includes/Services/EnrollmentService.php:301
+msgid "This course must be purchased."
+msgstr ""
+
+#: includes/Services/EnrollmentService.php:305
+msgid "This course is not available yet."
+msgstr ""
+
+#: includes/Services/EnrollmentService.php:309
+#: includes/Services/OrderService.php:80
+msgid "Enter the password on the course page first."
+msgstr ""
+
+#: includes/Services/ImportExportService.php:159
+msgid "No courses found in the file."
+msgstr ""
+
+#: includes/Services/ImportExportService.php:385
+msgid "Demo file not found."
+msgstr ""
+
+#: includes/Services/ImportExportService.php:397
+msgid "Could not import the demo course."
+msgstr ""
+
+#: includes/Services/InstructorService.php:101
+msgid "You have already applied or are already an instructor."
+msgstr ""
+
+#: includes/Services/OrderService.php:78
+msgid "This course is not available."
+msgstr ""
+
+#. translators: %s: course title
+#: includes/Services/OrderService.php:85
+#, php-format
+msgid "%s is full."
+msgstr ""
+
+#. translators: 1: course title, 2: list of course titles
+#: includes/Services/OrderService.php:94
+#, php-format
+msgid "%1$s requires you to complete these courses first: %2$s"
+msgstr ""
+
+#: includes/Services/OrderService.php:231
+msgid "There is nothing to purchase."
+msgstr ""
+
+#: includes/Services/OrderService.php:285
+msgid "Could not create the order."
+msgstr ""
+
+#: includes/Services/OrderService.php:349
+msgid "Payment completed. Course access granted."
+msgstr ""
+
+#: includes/Services/OrderService.php:362
+#: includes/Services/OrderService.php:486
+msgid "Order on hold, waiting for payment."
+msgstr ""
+
+#: includes/Services/OrderService.php:411
+msgid "Order refunded in full. Course access removed."
+msgstr ""
+
+#: includes/Services/OrderService.php:412
+msgid "Order cancelled. Course access removed."
+msgstr ""
+
+#: includes/Services/OrderService.php:413
+msgid "Payment failed."
+msgstr ""
+
+#: includes/Services/OrderService.php:451
+msgid "Restore this order from the trash before changing its status."
+msgstr ""
+
+#. translators: 1: current status, 2: requested status
+#: includes/Services/OrderService.php:458
+#, php-format
+msgid "An order that is %1$s cannot be changed to %2$s."
+msgstr ""
+
+#: includes/Services/OrderService.php:486
+msgid "Order set to pending payment."
+msgstr ""
+
+#. translators: %s: reason given by the admin
+#: includes/Services/OrderService.php:493
+#: includes/Services/OrderService.php:537
+#, php-format
+msgid "Reason: %s"
+msgstr ""
+
+#: includes/Services/OrderService.php:517
+msgid "Only a paid order can be refunded."
+msgstr ""
+
+#. translators: %s: amount that can still be refunded
+#: includes/Services/OrderService.php:527
+#, php-format
+msgid "Enter an amount between 0 and %s."
+msgstr ""
+
+#: includes/Services/OrderService.php:561
+msgid "pending payment"
+msgstr ""
+
+#: includes/Services/OrderService.php:562
+msgid "on hold"
+msgstr ""
+
+#: includes/Services/OrderService.php:563
+#: assets/build/admin.js:1
+msgid "completed"
+msgstr ""
+
+#: includes/Services/OrderService.php:564
+msgid "refunded"
+msgstr ""
+
+#: includes/Services/OrderService.php:565
+msgid "cancelled"
+msgstr ""
+
+#: includes/Services/OrderService.php:566
+msgid "failed"
+msgstr ""
+
+#: includes/Services/OrderService.php:639
+#: assets/build/admin.js:1
+msgid "System"
+msgstr ""
+
+#. translators: 1: amount refunded now, 2: total refunded so far
+#: includes/Services/OrderService.php:696
+#, php-format
+msgid "Partially refunded %1$s (%2$s in total). Course access kept."
+msgstr ""
+
+#: includes/Services/ProgressService.php:103
+msgid "Lesson not found."
+msgstr ""
+
+#: includes/Services/ProgressService.php:111
+msgid "Complete the previous lessons first."
+msgstr ""
+
+#: includes/Services/ProgressService.php:177
+msgid "Item not found."
+msgstr ""
+
+#: includes/Services/ProgressService.php:517
+msgid "Complete the previous lessons to unlock"
+msgstr ""
+
+#: includes/Services/QuizService.php:209
+msgid "Complete the previous lessons before taking this quiz."
+msgstr ""
+
+#: includes/Services/QuizService.php:249
+#: templates/parts/quiz-player.php:36
+msgid "This quiz has no questions yet."
+msgstr ""
+
+#: includes/Services/QuizService.php:255
+msgid "You have used all your attempts for this quiz."
+msgstr ""
+
+#: includes/Services/QuizService.php:350
+msgid "Answers are sent when the quiz is submitted."
+msgstr ""
+
+#: includes/Services/QuizService.php:355
+#: assets/js/frontend.js:666
+msgid "Choose an answer first."
+msgstr ""
+
+#: includes/Services/QuizService.php:361
+msgid "This question has already been answered."
+msgstr ""
+
+#: includes/Services/QuizService.php:455
+msgid "Question is not part of this attempt."
+msgstr ""
+
+#: includes/Services/QuizService.php:692
+msgid "This attempt cannot be graded."
+msgstr ""
+
+#: includes/Services/QuizService.php:796
+#: includes/Services/QuizService.php:984
+msgid "Attempt not found."
+msgstr ""
+
+#: includes/Services/QuizService.php:805
+msgid "Submit the quiz to see the result."
+msgstr ""
+
+#: includes/Services/QuizService.php:970
+msgid "Another request for this quiz is still running. Please try again."
+msgstr ""
+
+#: includes/Services/QuizService.php:988
+msgid "This attempt has already been submitted."
+msgstr ""
+
+#: includes/Services/QuizService.php:1000
+msgid "Time is up. The attempt has been submitted."
+msgstr ""
+
+#: includes/Services/ReportService.php:274
+msgid "Unknown"
+msgstr ""
+
+#: templates/archive-course.php:39
+msgid "Browse the catalogue, pick a course and start learning today."
+msgstr ""
+
+#: templates/archive-course.php:49
+msgid "Filter courses"
+msgstr ""
+
+#. translators: 1: first item, 2: last item, 3: total
+#: templates/archive-course.php:62
+#, php-format
+msgid "Showing %1$d–%2$d of %3$d course"
+msgid_plural "Showing %1$d–%2$d of %3$d courses"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/archive-course.php:69
+msgid "No courses match your filters"
+msgstr ""
+
+#: templates/archive-course.php:76
+#: templates/archive-course.php:117
+msgid "Clear filters"
+msgstr ""
+
+#: templates/archive-course.php:81
+#: templates/parts/filters.php:97
+msgid "Filters"
+msgstr ""
+
+#: templates/archive-course.php:105
+#: templates/dashboard/qa.php:101
+#: templates/learn.php:172
+#: templates/parts/quiz-player.php:65
+msgid "Previous"
+msgstr ""
+
+#: templates/archive-course.php:106
+#: templates/dashboard/qa.php:102
+#: templates/learn.php:188
+#: templates/learn.php:190
+#: templates/parts/quiz-player.php:66
+msgid "Next"
+msgstr ""
+
+#: templates/archive-course.php:115
+msgid "Try a different search or remove some filters."
+msgstr ""
+
+#. translators: %s: site name
+#: templates/auth-page.php:42
+#, php-format
+msgid "Back to %s"
+msgstr ""
+
+#. translators: %s: display name
+#: templates/auth/logged-in.php:17
+#, php-format
+msgid "You are signed in as %s"
+msgstr ""
+
+#. translators: %s: display name
+#: templates/auth/logged-in.php:18
+#: templates/instructor-register.php:28
+msgid "Go to dashboard"
+msgstr ""
+
+#: templates/auth/logged-in.php:19
+msgid "Not you? Log out"
+msgstr ""
+
+#: templates/auth/login.php:20
+msgid "Login"
+msgstr ""
+
+#: templates/auth/login.php:24
+msgid "Your password has been changed. You can sign in now."
+msgstr ""
+
+#: templates/auth/login.php:42
+#: templates/auth/lost-password.php:39
+msgid "Username or Email Address"
+msgstr ""
+
+#: templates/auth/login.php:46
+#: templates/auth/register.php:53
+#: templates/instructor-register.php:64
+#: templates/single-course-password.php:40
+#: assets/build/admin.js:1
+msgid "Password"
+msgstr ""
+
+#: templates/auth/login.php:53
+msgid "Remember me"
+msgstr ""
+
+#: templates/auth/login.php:55
+msgid "Forgot password?"
+msgstr ""
+
+#: templates/auth/login.php:65
+msgid "Don't have an account?"
+msgstr ""
+
+#: templates/auth/lost-password.php:18
+msgid "Forgot password"
+msgstr ""
+
+#: templates/auth/lost-password.php:22
+msgid "If an account matches what you entered, a password reset link is on its way. Check your inbox."
+msgstr ""
+
+#: templates/auth/lost-password.php:32
+msgid "Enter your username or email address and we will send you a link to set a new password."
+msgstr ""
+
+#: templates/auth/lost-password.php:43
+msgid "Send reset link"
+msgstr ""
+
+#: templates/auth/lost-password.php:47
+#: templates/auth/reset.php:50
+msgid "Back to sign in"
+msgstr ""
+
+#: templates/auth/parts/after-form.php:20
+msgid "Or"
+msgstr ""
+
+#: templates/auth/register.php:23
+msgid "Registration is closed at the moment."
+msgstr ""
+
+#: templates/auth/register.php:40
+#: templates/instructor-register.php:52
+msgid "Leave this field empty"
+msgstr ""
+
+#: templates/auth/register.php:45
+msgid "Username"
+msgstr ""
+
+#: templates/auth/register.php:57
+msgid "Confirm password"
+msgstr ""
+
+#: templates/auth/register.php:61
+msgid "Register"
+msgstr ""
+
+#: templates/auth/register.php:68
+msgid "Already have an account?"
+msgstr ""
+
+#: templates/auth/reset.php:17
+msgid "Set a new password"
+msgstr ""
+
+#: templates/auth/reset.php:21
+msgid "This reset link is invalid or has expired."
+msgstr ""
+
+#: templates/auth/reset.php:22
+msgid "Request a new link"
+msgstr ""
+
+#: templates/auth/reset.php:37
+msgid "New password"
+msgstr ""
+
+#: templates/auth/reset.php:41
+msgid "Confirm new password"
+msgstr ""
+
+#: templates/auth/reset.php:45
+msgid "Save password"
+msgstr ""
+
+#: templates/cart.php:34
+msgid "Your cart is empty."
+msgstr ""
+
+#: templates/cart.php:34
+#: templates/checkout.php:70
+#: templates/dashboard/courses.php:58
+#: templates/dashboard/overview.php:63
+msgid "Browse courses"
+msgstr ""
+
+#: templates/cart.php:45
+#: assets/build/admin.js:1
+#: assets/build/builder.js:1
+msgid "Remove"
+msgstr ""
+
+#: templates/cart.php:54
+#: templates/checkout.php:158
+msgid "Order summary"
+msgstr ""
+
+#: templates/cart.php:60
+msgid "Proceed to checkout"
+msgstr ""
+
+#: templates/checkout-receipt.php:23
+#: templates/checkout-receipt.php:26
+msgid "Order Confirmed"
+msgstr ""
+
+#: templates/checkout-receipt.php:24
+msgid "You will receive an order confirmation email shortly."
+msgstr ""
+
+#: templates/checkout-receipt.php:27
+msgid "You will receive an order confirmation email shortly. You get access to the course as soon as we receive your payment."
+msgstr ""
+
+#: templates/checkout-receipt.php:29
+msgid "Order details"
+msgstr ""
+
+#: templates/checkout-receipt.php:30
+msgid "This order is not paid."
+msgstr ""
+
+#: templates/checkout-receipt.php:39
+msgid "Order number"
+msgstr ""
+
+#: templates/checkout-receipt.php:41
+#: templates/checkout.php:121
+msgid "Payment method"
+msgstr ""
+
+#: templates/checkout-receipt.php:48
+msgid "Amount due"
+msgstr ""
+
+#: templates/checkout-receipt.php:53
+msgid "Check order list"
+msgstr ""
+
+#: templates/checkout-receipt.php:54
+msgid "Continue shopping"
+msgstr ""
+
+#: templates/checkout.php:27
+msgid "Order not found. Please log in with the account that placed it."
+msgstr ""
+
+#: templates/checkout.php:70
+msgid "No course selected."
+msgstr ""
+
+#: templates/checkout.php:72
+msgid "Please log in or create an account to continue."
+msgstr ""
+
+#: templates/checkout.php:74
+#: templates/instructor-register.php:36
+msgid "Log in"
+msgstr ""
+
+#: templates/checkout.php:76
+msgid "Create account"
+msgstr ""
+
+#: templates/checkout.php:80
+msgid "You already have access to these courses."
+msgstr ""
+
+#: templates/checkout.php:81
+msgid "Go to course"
+msgstr ""
+
+#: templates/checkout.php:83
+msgid "No payment method is configured yet. Please contact the site owner."
+msgstr ""
+
+#: templates/checkout.php:86
+msgid "Billing details"
+msgstr ""
+
+#. translators: %s: link to the terms page
+#: templates/checkout.php:104
+#, php-format
+msgid "I have read and accept the %s."
+msgstr ""
+
+#: templates/checkout.php:148
+msgid "Place order"
+msgstr ""
+
+#. translators: %s: total
+#: templates/checkout.php:149
+#, php-format
+msgid "Pay %s"
+msgstr ""
+
+#: templates/checkout.php:152
+msgid "Payments are processed securely by the selected provider. Your card details never touch this site."
+msgstr ""
+
+#: templates/checkout.php:164
+#: templates/dashboard/instructor-students.php:47
+#: assets/build/admin.js:1
+msgid "Enrolled"
+msgstr ""
+
+#: templates/dashboard.php:48
+msgid "Log out"
+msgstr ""
+
+#: templates/dashboard/announcements.php:27
+msgid "Announcement posted."
+msgstr ""
+
+#: templates/dashboard/announcements.php:28
+#: assets/build/admin.js:1
+msgid "New announcement"
+msgstr ""
+
+#: templates/dashboard/announcements.php:42
+#: assets/build/admin.js:1
+msgid "Message"
+msgstr ""
+
+#: templates/dashboard/announcements.php:46
+#: assets/build/admin.js:1
+msgid "Email enrolled students"
+msgstr ""
+
+#: templates/dashboard/announcements.php:48
+msgid "Post announcement"
+msgstr ""
+
+#: templates/dashboard/announcements.php:58
+msgid "Delete this announcement?"
+msgstr ""
+
+#: templates/dashboard/announcements.php:58
+#: templates/parts/qa.php:46
+#: assets/build/admin.js:1
+#: assets/build/admin.js:5
+#: assets/build/admin.js:13
+#: assets/build/admin.js:17
+#: assets/build/builder.js:1
+msgid "Delete"
+msgstr ""
+
+#: templates/dashboard/announcements.php:65
+msgid "No announcements yet."
+msgstr ""
+
+#: templates/dashboard/courses.php:34
+#: assets/build/admin.js:1
+#: assets/build/admin.js:25
+msgid "All"
+msgstr ""
+
+#: templates/dashboard/courses.php:35
+#: templates/dashboard/overview.php:42
+msgid "In progress"
+msgstr ""
+
+#: templates/dashboard/courses.php:57
+msgid "No courses here yet."
+msgstr ""
+
+#: templates/dashboard/instructor-courses.php:19
+#: assets/build/admin.js:1
+#: assets/build/builder.js:1
+msgid "Published"
+msgstr ""
+
+#: templates/dashboard/instructor-courses.php:20
+#: assets/build/admin.js:1
+msgid "Scheduled"
+msgstr ""
+
+#: templates/dashboard/instructor-courses.php:21
+#: assets/build/admin.js:1
+#: assets/build/builder.js:1
+msgid "Draft"
+msgstr ""
+
+#: templates/dashboard/instructor-courses.php:22
+#: assets/build/admin.js:1
+msgid "Pending review"
+msgstr ""
+
+#: templates/dashboard/instructor-courses.php:23
+#: assets/build/admin.js:1
+#: assets/build/builder.js:1
+msgid "Private"
+msgstr ""
+
+#: templates/dashboard/instructor-courses.php:28
+msgid "Create course"
+msgstr ""
+
+#: templates/dashboard/instructor-courses.php:38
+#: templates/parts/reviews.php:51
+#: assets/build/admin.js:1
+#: assets/build/admin.js:28
+msgid "Rating"
+msgstr ""
+
+#: templates/dashboard/instructor-courses.php:56
+#: assets/build/admin.js:1
+#: assets/build/admin.js:17
+#: assets/build/builder.js:1
+msgid "Edit"
+msgstr ""
+
+#: templates/dashboard/instructor-courses.php:58
+#: templates/dashboard/orders.php:61
+#: assets/build/admin.js:1
+#: assets/build/admin.js:13
+#: assets/build/admin.js:28
+msgid "View"
+msgstr ""
+
+#: templates/dashboard/instructor-courses.php:65
+msgid "You haven't created a course yet."
+msgstr ""
+
+#: templates/dashboard/instructor-earnings.php:43
+msgid "Total sales"
+msgstr ""
+
+#: templates/dashboard/instructor-earnings.php:52
+msgid "Sales"
+msgstr ""
+
+#: templates/dashboard/instructor-earnings.php:53
+#: assets/build/admin.js:28
+msgid "Revenue"
+msgstr ""
+
+#: templates/dashboard/instructor-earnings.php:67
+msgid "No sales yet."
+msgstr ""
+
+#. translators: %d: count
+#: templates/dashboard/instructor-students.php:38
+#, php-format
+msgid "%d enrollment"
+msgid_plural "%d enrollments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/dashboard/instructor-students.php:44
+#: assets/build/admin.js:1
+#: assets/build/admin.js:5
+msgid "Student"
+msgstr ""
+
+#: templates/dashboard/instructor-students.php:59
+msgid "Deleted user"
+msgstr ""
+
+#: templates/dashboard/instructor-students.php:93
+msgid "No students yet."
+msgstr ""
+
+#: templates/dashboard/orders.php:22
+#: assets/build/admin.js:1
+#: assets/build/admin.js:25
+msgid "Pending"
+msgstr ""
+
+#: templates/dashboard/orders.php:23
+msgid "Waiting for payment"
+msgstr ""
+
+#: templates/dashboard/orders.php:24
+#: templates/parts/filters.php:49
+#: assets/build/admin.js:1
+#: assets/build/blocks.js:1
+msgid "Paid"
+msgstr ""
+
+#: templates/dashboard/orders.php:25
+#: assets/build/admin.js:1
+msgid "Refunded"
+msgstr ""
+
+#: templates/dashboard/orders.php:26
+#: assets/build/admin.js:1
+#: assets/build/admin.js:5
+msgid "Cancelled"
+msgstr ""
+
+#: templates/dashboard/orders.php:59
+msgid "Pay"
+msgstr ""
+
+#: templates/dashboard/orders.php:69
+msgid "No purchases yet."
+msgstr ""
+
+#. translators: %s: name
+#: templates/dashboard/overview.php:38
+#, php-format
+msgid "Welcome back, %s"
+msgstr ""
+
+#: templates/dashboard/overview.php:41
+msgid "Enrolled courses"
+msgstr ""
+
+#: templates/dashboard/overview.php:48
+#: templates/parts/enroll-box.php:82
+msgid "Continue learning"
+msgstr ""
+
+#: templates/dashboard/overview.php:62
+msgid "You haven't enrolled in any course yet."
+msgstr ""
+
+#: templates/dashboard/overview.php:71
+msgid "Latest announcements"
+msgstr ""
+
+#. translators: %d: percent
+#: templates/dashboard/parts/enrolled-card.php:40
+#: templates/learn.php:72
+#: assets/js/frontend.js:333
+#, php-format,js-format
+msgid "%d%% complete"
+msgstr ""
+
+#: templates/dashboard/parts/enrolled-card.php:44
+#: assets/build/admin.js:1
+msgid "Continue"
+msgstr ""
+
+#: templates/dashboard/parts/enrolled-card.php:44
+msgid "Start"
+msgstr ""
+
+#: templates/dashboard/parts/enrolled-card.php:46
+msgid "View course"
+msgstr ""
+
+#: templates/dashboard/profile.php:20
+msgid "Profile saved."
+msgstr ""
+
+#: templates/dashboard/profile.php:22
+msgid "Display name"
+msgstr ""
+
+#. translators: %s: link
+#: templates/dashboard/profile.php:24
+#, php-format
+msgid "Change your name, email and password in your <a href=\"%s\">account settings</a>."
+msgstr ""
+
+#: templates/dashboard/profile.php:27
+#: templates/instructor-register.php:71
+#: assets/build/admin.js:17
+msgid "Headline"
+msgstr ""
+
+#: templates/dashboard/profile.php:28
+msgid "e.g. Front-end developer & teacher"
+msgstr ""
+
+#: templates/dashboard/profile.php:31
+msgid "Bio"
+msgstr ""
+
+#: templates/dashboard/profile.php:36
+msgid "Website"
+msgstr ""
+
+#: templates/dashboard/profile.php:37
+msgid "X / Twitter"
+msgstr ""
+
+#: templates/dashboard/profile.php:38
+msgid "LinkedIn"
+msgstr ""
+
+#: templates/dashboard/profile.php:39
+#: assets/build/builder.js:1
+msgid "YouTube"
+msgstr ""
+
+#: templates/dashboard/profile.php:47
+msgid "Save profile"
+msgstr ""
+
+#: templates/dashboard/qa.php:43
+msgid "Questions from students"
+msgstr ""
+
+#: templates/dashboard/qa.php:62
+#: assets/build/admin.js:1
+#: assets/build/admin.js:13
+msgid "Unanswered"
+msgstr ""
+
+#: templates/dashboard/qa.php:79
+#: templates/parts/qa.php:70
+msgid "Your answer"
+msgstr ""
+
+#: templates/dashboard/qa.php:80
+#: templates/parts/qa.php:71
+msgid "Write an answer…"
+msgstr ""
+
+#: templates/dashboard/qa.php:82
+msgid "Answer"
+msgstr ""
+
+#: templates/dashboard/qa.php:91
+msgid "Questions pages"
+msgstr ""
+
+#: templates/dashboard/qa.php:111
+msgid "No questions yet."
+msgstr ""
+
+#: templates/dashboard/quizzes.php:35
+#: templates/parts/quiz-player.php:48
+#: assets/build/admin.js:5
+msgid "Result"
+msgstr ""
+
+#: templates/dashboard/quizzes.php:47
+#: assets/build/admin.js:1
+#: assets/build/admin.js:5
+#: assets/js/frontend.js:397
+#: assets/js/frontend.js:738
+msgid "Waiting for review"
+msgstr ""
+
+#: templates/dashboard/quizzes.php:58
+msgid "No quiz attempts yet."
+msgstr ""
+
+#: templates/dashboard/settings.php:20
+msgid "Update your email, password and personal details in your WordPress profile."
+msgstr ""
+
+#: templates/dashboard/settings.php:21
+msgid "Edit account"
+msgstr ""
+
+#: templates/dashboard/settings.php:26
+#: templates/instructor-register.php:20
+msgid "Become an instructor"
+msgstr ""
+
+#: templates/dashboard/settings.php:28
+msgid "Your application is waiting for approval."
+msgstr ""
+
+#: templates/dashboard/settings.php:30
+#: templates/instructor-register.php:33
+msgid "Instructor access is not available for this account."
+msgstr ""
+
+#: templates/dashboard/settings.php:32
+msgid "Share your knowledge by creating courses on this site."
+msgstr ""
+
+#: templates/dashboard/settings.php:33
+msgid "Apply now"
+msgstr ""
+
+#: templates/dashboard/settings.php:39
+msgid "Your data"
+msgstr ""
+
+#: templates/dashboard/settings.php:40
+msgid "You can request an export or deletion of your personal data from the site administrator."
+msgstr ""
+
+#: templates/dashboard/settings.php:42
+msgid "Privacy policy"
+msgstr ""
+
+#: templates/dashboard/wishlist.php:30
+msgid "Your wishlist is empty."
+msgstr ""
+
+#: templates/instructor-register.php:23
+msgid "Instructor registration is closed at the moment."
+msgstr ""
+
+#: templates/instructor-register.php:26
+msgid "Thanks! Your application was received. We will email you when it is reviewed."
+msgstr ""
+
+#: templates/instructor-register.php:26
+msgid "You are now an instructor."
+msgstr ""
+
+#: templates/instructor-register.php:30
+msgid "You are already an instructor."
+msgstr ""
+
+#: templates/instructor-register.php:35
+msgid "Please log in with your existing account to apply as an instructor."
+msgstr ""
+
+#: templates/instructor-register.php:56
+msgid "Your name"
+msgstr ""
+
+#. translators: %s: login url
+#: templates/instructor-register.php:67
+#, php-format
+msgid "Already have an account? <a href=\"%s\">Log in</a> first."
+msgstr ""
+
+#: templates/instructor-register.php:72
+msgid "What do you teach?"
+msgstr ""
+
+#: templates/instructor-register.php:75
+msgid "Tell us about yourself"
+msgstr ""
+
+#: templates/instructor-register.php:79
+#: templates/parts/filters.php:82
+#: assets/build/admin.js:1
+msgid "Apply"
+msgstr ""
+
+#: templates/learn.php:60
+msgid "Toggle course content"
+msgstr ""
+
+#: templates/learn.php:80
+#: templates/single-course.php:96
+msgid "Course content"
+msgstr ""
+
+#: templates/learn.php:109
+#: templates/parts/curriculum.php:75
+msgid "Enroll to unlock"
+msgstr ""
+
+#: templates/learn.php:125
+msgid "That lesson is not available yet."
+msgstr ""
+
+#: templates/learn.php:183
+msgid "Mark as complete"
+msgstr ""
+
+#: templates/learn.php:188
+msgid "Complete this lesson to continue"
+msgstr ""
+
+#: templates/learn.php:192
+msgid "Back to course"
+msgstr ""
+
+#. translators: 1: author, 2: date
+#: templates/parts/announcements.php:25
+#, php-format
+msgid "%1$s · %2$s"
+msgstr ""
+
+#: templates/parts/attachments.php:22
+msgid "Resources"
+msgstr ""
+
+#: templates/parts/course-card.php:23
+#: templates/parts/filters.php:41
+#: templates/single-course.php:22
+#: assets/build/builder.js:1
+msgid "All levels"
+msgstr ""
+
+#: templates/parts/course-card.php:24
+#: templates/parts/filters.php:42
+#: templates/single-course.php:23
+#: assets/build/blocks.js:1
+#: assets/build/builder.js:1
+msgid "Beginner"
+msgstr ""
+
+#: templates/parts/course-card.php:25
+#: templates/parts/filters.php:43
+#: templates/single-course.php:24
+#: assets/build/blocks.js:1
+#: assets/build/builder.js:1
+msgid "Intermediate"
+msgstr ""
+
+#: templates/parts/course-card.php:26
+#: templates/parts/filters.php:44
+#: templates/single-course.php:25
+#: assets/build/blocks.js:1
+#: assets/build/builder.js:1
+msgid "Advanced"
+msgstr ""
+
+#. translators: %d: lessons
+#: templates/parts/course-card.php:54
+#: templates/single-course.php:55
+#: templates/single-course.php:106
+#, php-format
+msgid "%d lesson"
+msgid_plural "%d lessons"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: rating, 2: number of students
+#: templates/parts/course-card.php:63
+#, php-format
+msgid "Rated %1$s out of 5 by %2$d student"
+msgid_plural "Rated %1$s out of 5 by %2$d students"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: students
+#: templates/parts/course-card.php:69
+#: templates/single-course.php:54
+#, php-format
+msgid "%d student"
+msgid_plural "%d students"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/parts/curriculum.php:22
+msgid "The curriculum will be published soon."
+msgstr ""
+
+#. translators: %d: number of items
+#: templates/parts/curriculum.php:39
+#, php-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/parts/curriculum.php:67
+#: templates/parts/curriculum.php:69
+#: assets/build/builder.js:1
+msgid "Preview"
+msgstr ""
+
+#: templates/parts/curriculum.php:75
+msgid "Locked"
+msgstr ""
+
+#: templates/parts/enroll-box.php:48
+msgid "Buy now"
+msgstr ""
+
+#: templates/parts/enroll-box.php:62
+msgid "Preview this course"
+msgstr ""
+
+#. translators: 1: done, 2: total
+#: templates/parts/enroll-box.php:75
+#, php-format
+msgid "%1$d of %2$d completed"
+msgstr ""
+
+#: templates/parts/enroll-box.php:78
+msgid "You have completed this course."
+msgstr ""
+
+#: templates/parts/enroll-box.php:82
+#: templates/parts/enroll-box.php:95
+msgid "Start learning"
+msgstr ""
+
+#. translators: %d: percent
+#: templates/parts/enroll-box.php:90
+#, php-format
+msgid "%d%% off"
+msgstr ""
+
+#: templates/parts/enroll-box.php:96
+msgid "No enrollment needed to read. Enroll to save your progress and take quizzes."
+msgstr ""
+
+#: templates/parts/enroll-box.php:103
+msgid "Complete these courses first:"
+msgstr ""
+
+#: templates/parts/enroll-box.php:113
+msgid "Enroll for free"
+msgstr ""
+
+#: templates/parts/enroll-box.php:117
+msgid "Log in to enroll"
+msgstr ""
+
+#: templates/parts/enroll-box.php:125
+msgid "This course cannot be bought right now."
+msgstr ""
+
+#: templates/parts/enroll-box.php:140
+msgid "This course includes"
+msgstr ""
+
+#: templates/parts/enroll-box.php:145
+msgid "Duration"
+msgstr ""
+
+#: templates/parts/enroll-box.php:156
+msgid "Lifetime"
+msgstr ""
+
+#: templates/parts/enroll-box.php:158
+msgid "Access"
+msgstr ""
+
+#: templates/parts/enroll-box.php:160
+msgid "Progression"
+msgstr ""
+
+#: templates/parts/enroll-box.php:160
+#: assets/build/builder.js:1
+msgid "Step by step"
+msgstr ""
+
+#: templates/parts/filters.php:47
+msgid "Free & paid"
+msgstr ""
+
+#: templates/parts/filters.php:53
+msgid "Title A–Z"
+msgstr ""
+
+#: templates/parts/filters.php:54
+msgid "Price: low to high"
+msgstr ""
+
+#: templates/parts/filters.php:55
+msgid "Most popular"
+msgstr ""
+
+#: templates/parts/filters.php:75
+#: templates/parts/filters.php:192
+msgid "Sort by"
+msgstr ""
+
+#: templates/parts/filters.php:99
+msgid "Clear all"
+msgstr ""
+
+#: templates/parts/filters.php:104
+#: templates/parts/filters.php:156
+msgid "Search courses"
+msgstr ""
+
+#: templates/parts/filters.php:106
+#: templates/parts/filters.php:158
+msgid "Search courses…"
+msgstr ""
+
+#: templates/parts/filters.php:111
+#: templates/parts/filters.php:163
+msgid "Category"
+msgstr ""
+
+#: templates/parts/filters.php:114
+#: templates/parts/filters.php:165
+#: assets/build/admin.js:1
+msgid "All categories"
+msgstr ""
+
+#: templates/parts/filters.php:127
+#: templates/parts/filters.php:174
+#: assets/build/blocks.js:1
+#: assets/build/builder.js:1
+msgid "Level"
+msgstr ""
+
+#: templates/parts/filters.php:146
+msgid "Apply filters"
+msgstr ""
+
+#: templates/parts/filters.php:200
+msgid "Filter"
+msgstr ""
+
+#: templates/parts/qa.php:19
+msgid "Questions & answers"
+msgstr ""
+
+#: templates/parts/qa.php:21
+msgid "Posted."
+msgstr ""
+
+#: templates/parts/qa.php:25
+msgid "Ask a question about this lesson"
+msgstr ""
+
+#: templates/parts/qa.php:28
+msgid "Post question"
+msgstr ""
+
+#: templates/parts/qa.php:41
+#: templates/parts/qa.php:58
+#: templates/single-course.php:161
+#: assets/build/admin.js:1
+#: assets/build/admin.js:17
+msgid "Instructor"
+msgid_plural "Instructors"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/parts/qa.php:46
+msgid "Delete this question and its answers?"
+msgstr ""
+
+#: templates/parts/qa.php:73
+#: assets/build/admin.js:13
+msgid "Reply"
+msgstr ""
+
+#: templates/parts/qa.php:81
+msgid "No questions yet. Be the first to ask."
+msgstr ""
+
+#: templates/parts/quiz-player.php:28
+msgid "Pass mark"
+msgstr ""
+
+#: templates/parts/quiz-player.php:29
+msgid "Time limit"
+msgstr ""
+
+#. translators: %d: minutes
+#: templates/parts/quiz-player.php:29
+#, php-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: minutes
+#: templates/parts/quiz-player.php:29
+msgid "None"
+msgstr ""
+
+#. translators: %d: minutes
+#: templates/parts/quiz-player.php:30
+msgid "Attempts"
+msgstr ""
+
+#. translators: %d: minutes
+#: templates/parts/quiz-player.php:30
+msgid "Unlimited"
+msgstr ""
+
+#: templates/parts/quiz-player.php:34
+msgid "Enroll in the course to take this quiz."
+msgstr ""
+
+#: templates/parts/quiz-player.php:38
+msgid "Start quiz"
+msgstr ""
+
+#: templates/parts/quiz-player.php:42
+msgid "Previous attempts"
+msgstr ""
+
+#: templates/parts/quiz-player.php:46
+msgid "Attempt"
+msgstr ""
+
+#: templates/parts/quiz-player.php:67
+msgid "Submit quiz"
+msgstr ""
+
+#: templates/parts/reviews.php:24
+msgid "Student reviews"
+msgstr ""
+
+#. translators: %d: reviews
+#: templates/parts/reviews.php:31
+#: templates/single-course.php:51
+#, php-format
+msgid "%d review"
+msgid_plural "%d reviews"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: stars
+#: templates/parts/reviews.php:37
+#: templates/parts/reviews.php:54
+#, php-format
+msgid "%d star"
+msgid_plural "%d stars"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/parts/reviews.php:47
+msgid "Thanks for your review!"
+msgstr ""
+
+#: templates/parts/reviews.php:49
+msgid "Update your review"
+msgstr ""
+
+#: templates/parts/reviews.php:49
+msgid "Leave a review"
+msgstr ""
+
+#: templates/parts/reviews.php:59
+msgid "Your review"
+msgstr ""
+
+#: templates/parts/reviews.php:62
+msgid "Submit review"
+msgstr ""
+
+#. translators: %d: stars
+#: templates/parts/reviews.php:77
+#, php-format
+msgid "%d out of 5"
+msgstr ""
+
+#: templates/parts/reviews.php:86
+msgid "No reviews yet."
+msgstr ""
+
+#: templates/single-course-password.php:31
+msgid "This course is password protected. Enter the password to see its details."
+msgstr ""
+
+#: templates/single-course-password.php:34
+msgid "That password is not correct. Please try again."
+msgstr ""
+
+#: templates/single-course-password.php:43
+msgid "Unlock course"
+msgstr ""
+
+#. translators: %s: date
+#: templates/single-course.php:60
+#, php-format
+msgid "Updated %s"
+msgstr ""
+
+#: templates/single-course.php:86
+msgid "What you'll learn"
+msgstr ""
+
+#. translators: %d: sections
+#: templates/single-course.php:104
+#, php-format
+msgid "%d section"
+msgid_plural "%d sections"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: quizzes
+#: templates/single-course.php:108
+#, php-format
+msgid "%d quiz"
+msgid_plural "%d quizzes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/single-course.php:119
+#: assets/build/builder.js:1
+msgid "Requirements"
+msgstr ""
+
+#. translators: %s: linked course title
+#: templates/single-course.php:127
+#, php-format
+msgid "Complete the course %s first"
+msgstr ""
+
+#: templates/single-course.php:150
+#: assets/build/builder.js:1
+msgid "Who this course is for"
+msgstr ""
+
+#. translators: %s: instructor name
+#: templates/single-course.php:178
+#, php-format
+msgid "See all courses by %s."
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/builder.js:1
+#: assets/js/frontend.js:71
+msgid "Something went wrong."
+msgstr ""
+
+#. translators: 1: first item number, 2: last item number, 3: total items
+#: assets/build/admin.js:1
+#, js-format
+msgid "Showing %1$d–%2$d of %3$d"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Rows per page"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "First page"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Previous page"
+msgstr ""
+
+#. translators: %d: page number
+#: assets/build/admin.js:1
+#, js-format
+msgid "Page %d"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Next page"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Last page"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Search…"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Bulk action"
+msgstr ""
+
+#. translators: %d: number of selected items
+#: assets/build/admin.js:1
+#, js-format
+msgid "%d selected"
+msgid_plural "%d selected"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: column name
+#: assets/build/admin.js:1
+#, js-format
+msgid "Sort by %s, ascending"
+msgstr ""
+
+#. translators: %s: column name
+#: assets/build/admin.js:1
+#, js-format
+msgid "Sort by %s, descending"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Nothing here yet."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Select all"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Select row"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "No data for this period."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "enrolled in"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "finished a quiz in"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "purchased"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "reviewed"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "applied to become an instructor"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Last 30 days at a glance."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "New course"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Finish setting up ShapeLMS"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Create the dashboard and checkout pages, choose your currency and import a demo course."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Run setup wizard"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Published courses"
+msgstr ""
+
+#. translators: %d: active students
+#: assets/build/admin.js:1
+#, js-format
+msgid "%d active"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Enrollments (30 days)"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Completions (30 days)"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Revenue (30 days)"
+msgstr ""
+
+#. translators: %s: all-time revenue
+#: assets/build/admin.js:1
+#, js-format
+msgid "%s total"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Pending instructors"
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/admin.js:28
+msgid "Enrollments"
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/admin.js:28
+msgid "Completions"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Recent activity"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "No activity yet"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Enrollments, completions and purchases will show up here."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Today"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Yesterday"
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/admin.js:28
+msgid "Last 7 days"
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/admin.js:28
+msgid "Last 30 days"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "This month"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Last month"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "This year"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Filter by category"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Filter by date"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "All dates"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Quick ranges"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "By month"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Custom range…"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "From date"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "To date"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Filter by status"
+msgstr ""
+
+#. translators: %d: number of active filters
+#: assets/build/admin.js:1
+#, js-format
+msgid "Clear filters (%d)"
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/admin.js:28
+msgid "Trash"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Enroll a student"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "User"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Type at least two characters to search by name or email."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Select a course"
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/admin.js:28
+#: assets/build/builder.js:1
+msgid "Cancel"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Student enrolled."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Enroll"
+msgstr ""
+
+#. translators: %s: registration date
+#: assets/build/admin.js:1
+#, js-format
+msgid "Joined %s"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Reset all progress for this course?"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Progress reset."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Reset"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Remove this student from the course?"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Student removed from course."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Activity"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Pass"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Fail"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Attempt review"
+msgstr ""
+
+#. translators: %d: percent
+#: assets/build/admin.js:1
+#: assets/js/frontend.js:396
+#: assets/js/frontend.js:723
+#, js-format
+msgid "%d%%"
+msgstr ""
+
+#. translators: 1: score, 2: maximum score
+#: assets/build/admin.js:1
+#, js-format
+msgid "%1$s / %2$s point"
+msgid_plural "%1$s / %2$s points"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:1
+msgid "Answer:"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Correct:"
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/admin.js:13
+msgid "Answered"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Delete this reply permanently?"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Reply deleted."
+msgstr ""
+
+#. translators: %d: number of replies
+#: assets/build/admin.js:1
+#, js-format
+msgid "%d reply"
+msgid_plural "%d replies"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:1
+msgid "No replies yet"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Your reply"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Write an answer the student will see under the lesson…"
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/builder.js:1
+#: assets/js/frontend.js:988
+msgid "Close"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Reply posted."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Post reply"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Edit announcement"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "e.g. Live session moved to Friday"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Enrolled students see this on the course page."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Announcement published."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Announcement updated."
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/builder.js:1
+msgid "Publish"
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/admin.js:28
+msgid "Save changes"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Pending payment"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "On hold (waiting for payment)"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Customer changed or canceled order"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Payment declined"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Fraudulent order"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Courses unavailable"
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/admin.js:28
+msgid "Mark as paid"
+msgstr ""
+
+#. translators: 1: customer name, 2: course titles
+#: assets/build/admin.js:1
+#, js-format
+msgid "%1$s gets access to: %2$s."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "The student"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Only do this if you can see the payment in your gateway dashboard."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Only do this after you have received the money."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Back"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Order marked as paid. The student now has access."
+msgstr ""
+
+#. translators: %d: order id
+#: assets/build/admin.js:1
+#, js-format
+msgid "Cancel order #%d"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Reason for cancellation"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Select a reason"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Other"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Describe the reason"
+msgstr ""
+
+#. translators: %s: course titles
+#: assets/build/admin.js:1
+#, js-format
+msgid "The student loses access to %s. Cancelling does not send money back; use Refund for that."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Order cancelled."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Cancel order"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Refund"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Amount to refund"
+msgstr ""
+
+#. translators: %s: amount
+#: assets/build/admin.js:1
+#, js-format
+msgid "Up to %s. A full refund removes course access; a partial refund keeps it."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Reason (optional)"
+msgstr ""
+
+#. translators: %s: gateway name
+#: assets/build/admin.js:1
+#, js-format
+msgid "This records the refund in ShapeLMS. Send the money back from your %s dashboard; the refund it reports later is not counted twice."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "This records the refund in ShapeLMS. Return the money to the student yourself."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Order refunded. Course access removed."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Partial refund recorded. Course access kept."
+msgstr ""
+
+#. translators: %s: amount
+#: assets/build/admin.js:1
+#, js-format
+msgid "Refund %s"
+msgstr ""
+
+#. translators: %s: status
+#: assets/build/admin.js:1
+#, js-format
+msgid "Change status to %s"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "The payment is marked as failed and the student has no access."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "The order waits for payment again. The student has no access until it is marked as paid."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Order status changed."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Change status"
+msgstr ""
+
+#. translators: %d: order id
+#: assets/build/admin.js:1
+#, js-format
+msgid "Order #%d"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Restore this order from the trash to change it."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Change status…"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "This order was refunded in full. Nothing else can be changed."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Order history"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Add a note"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Add a private note…"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Note added."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Add note"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "No changes recorded yet."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Incomplete"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Unpaid"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Partially Refunded"
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/admin.js:5
+msgid "Active"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Setup needed"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Off"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Copied"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Copy"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Test mode is on but a live key is entered. Use your pk_test_ and sk_test_ keys, or turn test mode off."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Live mode is on but a test key is entered. Real payments need your pk_live_ and sk_live_ keys."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Live"
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/admin.js:28
+msgid "Enabled"
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/admin.js:28
+msgid "Disabled"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Fill in the required details below so students know how to pay."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Add your API credentials below. This method is hidden at checkout until they are saved."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Turn this method on to offer it at checkout and edit its checkout details."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Turn this method on to add its API keys and offer it at checkout."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Environment"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "API credentials"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Secret values are stored on your server and never shown again after saving."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Webhook"
+msgstr ""
+
+#. translators: %s: payment provider name.
+#: assets/build/admin.js:1
+#, js-format
+msgid "Open %s webhooks"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Webhook URL"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Checkout details"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "More options"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Courses are sold through WooCommerce, so students pay with your WooCommerce payment methods. The methods below are used only by Native Checkout."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "WooCommerce payments"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "No payment method is active yet. Students can enroll in free courses, but cannot buy paid ones until you set one up."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Payment methods"
+msgstr ""
+
+#. translators: 1: active methods, 2: all methods.
+#: assets/build/admin.js:1
+#, js-format
+msgid "%1$d of %2$d active"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "— Select a page —"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "On"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Send this email"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "You are all set!"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Pages were created and your settings are saved."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Create your first course"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Open the demo course"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "All settings"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Welcome"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "This wizard creates the pages ShapeLMS needs (dashboard, checkout, instructor registration), sets your currency and can import a demo course so you can see everything working."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "You can change all of this later in Settings."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "How do you want to sell courses?"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "WooCommerce (not installed)"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Add your Stripe or PayPal keys in Settings → Payments when you are ready to accept payments. Free courses work right away."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Demo content"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Import a demo course with lessons and a quiz"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "The demo course is created as a draft. Delete it whenever you like."
+msgstr ""
+
+#. translators: 1: current step, 2: total steps, 3: step title
+#: assets/build/admin.js:1
+#, js-format
+msgid "Step %1$d of %2$d: %3$s"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Finish setup"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Export courses"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Downloads courses with their curriculum and quiz questions as JSON. Enrollments are not included."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Course IDs (comma separated, empty = all)"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Export JSON"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Import courses"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Upload a JSON file exported from ShapeLMS. Courses are created as new drafts."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "That file is not valid JSON."
+msgstr ""
+
+#. translators: %d: number of courses
+#: assets/build/admin.js:1
+#, js-format
+msgid "Imported %d course."
+msgid_plural "Imported %d courses."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:1
+msgid "Choose JSON file"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Or create the bundled demo course (one draft), or a sample pack of six published courses to try the archive, filters, checkout and dashboards."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Demo course created."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Import demo course"
+msgstr ""
+
+#. translators: %d: number of courses
+#: assets/build/admin.js:1
+#, js-format
+msgid "Created %d sample course."
+msgid_plural "Created %d sample courses."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:1
+msgid "Create 6 sample courses"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Plugin version"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Database version"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "WordPress"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "PHP"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Pretty permalinks"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Off — lesson URLs need pretty permalinks"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Not active"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Action Scheduler"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Available (background emails)"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Not available (WP-Cron is used)"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Pages"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Missing"
+msgstr ""
+
+#. translators: %s: course title
+#: assets/build/admin.js:1
+#, js-format
+msgid "Move \"%s\" to the trash?"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Course moved to trash."
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/admin.js:28
+msgid "Restore"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Move to trash"
+msgstr ""
+
+#. translators: %s: course title
+#: assets/build/admin.js:1
+#, js-format
+msgid "Status of %s"
+msgstr ""
+
+#. translators: %s: course status
+#: assets/build/admin.js:1
+#, js-format
+msgid "Status changed to %s."
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/builder.js:1
+msgid "Course submitted for review."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "You cannot change the status of this course."
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/admin.js:17
+msgid "Author"
+msgstr ""
+
+#. translators: %s: category name
+#: assets/build/admin.js:1
+#, js-format
+msgid "Show courses in %s"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Uncategorized"
+msgstr ""
+
+#. translators: %d: number of courses
+#: assets/build/admin.js:1
+#, js-format
+msgid "Move %d course to the trash?"
+msgid_plural "Move %d courses to the trash?"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of courses
+#: assets/build/admin.js:1
+#, js-format
+msgid "%d course updated."
+msgid_plural "%d courses updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:1
+msgid "Only the course author can trash or restore these courses."
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/admin.js:5
+#: assets/build/admin.js:28
+msgid "All statuses"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "No courses match these filters."
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "No courses yet. Create your first course."
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/builder.js:1
+msgid "Course title"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Create and open builder"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Source"
+msgstr ""
+
+#: assets/build/admin.js:1
+msgid "Enroll student"
+msgstr ""
+
+#: assets/build/admin.js:1
+#: assets/build/admin.js:5
+#: assets/build/admin.js:13
+#: assets/build/admin.js:17
+#: assets/build/admin.js:28
+msgid "Delete permanently"
+msgstr ""
+
+#. translators: %d: number of enrollments
+#: assets/build/admin.js:1
+#, js-format
+msgid "Delete %d enrollment permanently? The student loses access to the course and their lesson progress in it is deleted. Their user account, quiz attempts and orders are kept. This cannot be undone."
+msgid_plural "Delete %d enrollments permanently? The students lose access to these courses and their lesson progress in them is deleted. Their user accounts, quiz attempts and orders are kept. This cannot be undone."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of enrollments
+#: assets/build/admin.js:3
+#, js-format
+msgid "%d enrollment deleted."
+msgid_plural "%d enrollments deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of enrollments
+#: assets/build/admin.js:5
+#, js-format
+msgid "%d enrollment was skipped: it no longer exists or you cannot edit its course."
+msgid_plural "%d enrollments were skipped: they no longer exist or you cannot edit their courses."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:5
+#: assets/build/admin.js:9
+#: assets/build/admin.js:13
+#: assets/build/admin.js:17
+#: assets/build/admin.js:28
+msgid "All courses"
+msgstr ""
+
+#: assets/build/admin.js:5
+msgid "No enrollments yet."
+msgstr ""
+
+#: assets/build/admin.js:5
+#: assets/js/frontend.js:391
+msgid "Review"
+msgstr ""
+
+#: assets/build/admin.js:5
+msgid "Delete this attempt? The student will get the attempt back."
+msgstr ""
+
+#: assets/build/admin.js:5
+msgid "Attempt deleted."
+msgstr ""
+
+#. translators: %d: number of attempts
+#: assets/build/admin.js:5
+#, js-format
+msgid "Delete %d quiz attempt permanently? Its answers are deleted too and the student gets the attempt back. This cannot be undone."
+msgid_plural "Delete %d quiz attempts permanently? Their answers are deleted too and the students get the attempts back. This cannot be undone."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of attempts
+#: assets/build/admin.js:7
+#, js-format
+msgid "%d attempt deleted."
+msgid_plural "%d attempts deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of attempts
+#: assets/build/admin.js:9
+#, js-format
+msgid "%d attempt was skipped: it no longer exists or you cannot edit its course."
+msgid_plural "%d attempts were skipped: they no longer exist or you cannot edit their courses."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: result, 2: number of attempts
+#. translators: 1: status, 2: number of questions
+#. translators: 1: order status, 2: number of orders
+#: assets/build/admin.js:9
+#: assets/build/admin.js:13
+#: assets/build/admin.js:28
+#, js-format
+msgid "%1$s (%2$d)"
+msgstr ""
+
+#: assets/build/admin.js:9
+msgid "No attempts match this filter."
+msgstr ""
+
+#: assets/build/admin.js:9
+msgid "No attempts yet."
+msgstr ""
+
+#. translators: %d: number of questions
+#: assets/build/admin.js:9
+#, js-format
+msgid "Delete %d question permanently? Its replies are deleted too. This cannot be undone."
+msgid_plural "Delete %d questions permanently? Their replies are deleted too. This cannot be undone."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of questions
+#: assets/build/admin.js:11
+#, js-format
+msgid "%d question deleted."
+msgid_plural "%d questions deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of questions
+#: assets/build/admin.js:13
+#, js-format
+msgid "%d question was skipped: it no longer exists or you cannot edit its course."
+msgid_plural "%d questions were skipped: they no longer exist or you cannot edit their courses."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:13
+msgid "Replies"
+msgstr ""
+
+#: assets/build/admin.js:13
+msgid "No questions match these filters."
+msgstr ""
+
+#: assets/build/admin.js:13
+msgid "No questions yet. Students ask them under the lessons."
+msgstr ""
+
+#. translators: %d: number of announcements
+#: assets/build/admin.js:13
+#, js-format
+msgid "Delete %d announcement permanently? Students will no longer see it. This cannot be undone."
+msgid_plural "Delete %d announcements permanently? Students will no longer see them. This cannot be undone."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of announcements
+#: assets/build/admin.js:15
+#, js-format
+msgid "%d announcement deleted."
+msgid_plural "%d announcements deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of announcements
+#: assets/build/admin.js:17
+#, js-format
+msgid "%d announcement was skipped: it no longer exists or you cannot edit its course."
+msgid_plural "%d announcements were skipped: they no longer exist or you cannot edit their courses."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:17
+msgid "Add new"
+msgstr ""
+
+#: assets/build/admin.js:17
+msgid "No announcements match these filters."
+msgstr ""
+
+#: assets/build/admin.js:17
+msgid "No announcements yet. Use \"Add new\" to post one to a course."
+msgstr ""
+
+#: assets/build/admin.js:17
+msgid "Approve"
+msgstr ""
+
+#: assets/build/admin.js:17
+msgid "Reject"
+msgstr ""
+
+#: assets/build/admin.js:17
+msgid "Block"
+msgstr ""
+
+#: assets/build/admin.js:17
+msgid "Instructor updated."
+msgstr ""
+
+#: assets/build/admin.js:17
+msgid "Joined"
+msgstr ""
+
+#: assets/build/admin.js:17
+msgid "Block this instructor? Their courses stay published."
+msgstr ""
+
+#. translators: %d: number of instructors
+#: assets/build/admin.js:19
+#, js-format
+msgid "Block %d instructor? They can no longer manage courses. Their courses stay published."
+msgid_plural "Block %d instructors? They can no longer manage courses. Their courses stay published."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of instructors
+#: assets/build/admin.js:21
+#, js-format
+msgid "Delete %d instructor permanently? Their instructor role and profile (headline, bio, social links) are removed. Their user account and courses are kept. This cannot be undone."
+msgid_plural "Delete %d instructors permanently? Their instructor role and profile (headline, bio, social links) are removed. Their user accounts and courses are kept. This cannot be undone."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:22
+#, js-format
+msgid "%d instructor deleted."
+msgid_plural "%d instructors deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:23
+#, js-format
+msgid "%d instructor updated."
+msgid_plural "%d instructors updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of users
+#: assets/build/admin.js:25
+#, js-format
+msgid "%d site administrator was skipped; administrators always keep instructor access."
+msgid_plural "%d site administrators were skipped; administrators always keep instructor access."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:25
+msgid "Approved"
+msgstr ""
+
+#: assets/build/admin.js:25
+msgid "Rejected"
+msgstr ""
+
+#: assets/build/admin.js:25
+msgid "Blocked"
+msgstr ""
+
+#: assets/build/admin.js:25
+msgid "No instructors yet."
+msgstr ""
+
+#. translators: %d: number of orders
+#: assets/build/admin.js:25
+#, js-format
+msgid "Delete %d order permanently? This cannot be undone. Enrollments are not changed."
+msgid_plural "Delete %d orders permanently? This cannot be undone. Enrollments are not changed."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of orders
+#: assets/build/admin.js:25
+#, js-format
+msgid "Mark %d order as paid? The student gets course access. Only do this after you have received the money."
+msgid_plural "Mark %d orders as paid? The students get course access. Only do this after you have received the money."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of orders
+#: assets/build/admin.js:25
+#, js-format
+msgid "Cancel %d order? Paid orders lose their course access. No money is sent back."
+msgid_plural "Cancel %d orders? Paid orders lose their course access. No money is sent back."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:25
+#, js-format
+msgid "%d order marked as paid."
+msgid_plural "%d orders marked as paid."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:25
+#, js-format
+msgid "%d order cancelled."
+msgid_plural "%d orders cancelled."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:25
+#, js-format
+msgid "%d order moved to the trash."
+msgid_plural "%d orders moved to the trash."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:25
+#, js-format
+msgid "%d order restored."
+msgid_plural "%d orders restored."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:25
+#, js-format
+msgid "%d order deleted permanently."
+msgid_plural "%d orders deleted permanently."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of orders
+#: assets/build/admin.js:28
+#, js-format
+msgid "%d order was skipped because its status cannot change that way."
+msgid_plural "%d orders were skipped because their status cannot change that way."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/admin.js:28
+msgid "Order ID"
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Customer"
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Payment"
+msgstr ""
+
+#. translators: %s: refunded amount
+#: assets/build/admin.js:28
+#, js-format
+msgid "%s refunded"
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "No orders match these filters."
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "The trash is empty."
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "No orders yet."
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "All payment statuses"
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Completion rate"
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Reviews"
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Export CSV"
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Last 90 days"
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Last year"
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Enrollments and completions"
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Switch features on or off. Disabled modules load no code."
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Add-on"
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Requires:"
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Module enabled. Reload to apply."
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Module disabled. Reload to apply."
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Payments"
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Settings saved."
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Choose how students pay for courses on Native Checkout. Select a method to add its API keys and options."
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "You have unsaved changes."
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Setup wizard"
+msgstr ""
+
+#: assets/build/admin.js:28
+msgid "Import / Export"
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "Course ID (0 = current course)"
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "Shows for the current course on course pages. Set a course ID to use it elsewhere."
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "Tag slug"
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "Any"
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "Featured courses only"
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "LMS Dashboard"
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "The student and instructor dashboard renders here on the front end."
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "LMS Checkout"
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "The checkout renders here on the front end."
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "LMS Cart"
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "The cart renders here on the front end."
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "Instructor Registration"
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "The instructor application form renders here on the front end."
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "LMS Sign In"
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "The login, lost password and reset password forms render here on the front end."
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "LMS Sign Up"
+msgstr ""
+
+#: assets/build/blocks.js:1
+msgid "The student registration form renders here on the front end."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Use this file"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Replace"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Choose"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Add item"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Course basics"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Short description"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Shown on course cards and under the title."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Course image"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Intro video URL"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "YouTube or Vimeo link shown in the enroll box."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "No categories yet. Add some under ShapeLMS → Categories."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "What students will learn"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "e.g. Build a responsive layout with CSS Grid"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "e.g. Basic HTML knowledge"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "e.g. Designers moving into front-end"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Answer options (tick the correct ones)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Correct"
+msgstr ""
+
+#. translators: %d: option number
+#: assets/build/builder.js:1
+#, js-format
+msgid "Option %d"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Add option"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Give partial credit"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Question type"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Points"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Text with blanks"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Write {blank} where a gap should appear. Then list one accepted answer per blank below; separate alternatives with |."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Extra details (optional)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Correct answer"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Accepted answers (one per line)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Case sensitive"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Answers, one line per blank (alternatives separated by |)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Explanation (shown after answering)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Save question"
+msgstr ""
+
+#. translators: %d: number of questions
+#: assets/build/builder.js:1
+#, js-format
+msgid "Questions (%d)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "(untitled)"
+msgstr ""
+
+#. translators: %s: points
+#: assets/build/builder.js:1
+#, js-format
+msgid "%s pt"
+msgid_plural "%s pts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/build/builder.js:1
+msgid "Move up"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Move down"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Delete this question?"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "New question"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Add question"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Question saved."
+msgstr ""
+
+#: assets/build/builder.js:1
+#: assets/js/frontend.js:859
+msgid "Saved."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "No video"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Vimeo"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Self-hosted (MP4)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Embed code"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Video URL"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Video file URL"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Choose video"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Choose from media library"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Embed code (iframe)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Only iframes from known video hosts are kept."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Lesson content"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Attachments"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Add attachments"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Add files"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Draft (hidden)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Duration (minutes)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Free preview"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Anyone can open this lesson without enrolling."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Time limit (minutes, 0 = none)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Attempts allowed (0 = unlimited)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Pass mark (%)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Questions per page (0 = all)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Feedback"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "After each answer: students check choice and true/false questions one by one, and a checked answer is final. Other types are graded at the end."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "After each answer"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "At the end"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Score only"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Randomize question order"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Show correct answers in results"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Save"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Save & close"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Drag to reorder"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Topic title"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Delete topic"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "No lessons yet. Add one below."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Quiz title"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Lesson title"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Add"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Schedule publishing"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Pick when this course should go live. Until then visitors cannot see it; it publishes by itself at that time."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Time"
+msgstr ""
+
+#. translators: 1: time zone, 2: current date and time
+#: assets/build/builder.js:1
+#, js-format
+msgid "Times use the site time zone (%1$s). It is now %2$s there."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "That time has already passed. Pick a later date or time."
+msgstr ""
+
+#. translators: %s: date and time
+#: assets/build/builder.js:1
+#, js-format
+msgid "This course is live now. Scheduling takes it offline until %s."
+msgstr ""
+
+#. translators: %s: date and time
+#: assets/build/builder.js:1
+#, js-format
+msgid "It will go live on %s. Press the button to confirm."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Update schedule"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Schedule course"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Keep current date"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Clear"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "This course is scheduled"
+msgstr ""
+
+#. translators: 1: date and time, 2: time zone
+#: assets/build/builder.js:1
+#, js-format
+msgid "It goes live on %1$s (%2$s)."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Change date"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Cancel schedule"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Basics"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Curriculum"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Delete this topic and everything in it?"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Delete this item? Student progress for it will be lost."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Drag topics and lessons to reorder. Click a lesson or quiz to edit its content."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "New topic title, e.g. \"Getting started\""
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Add topic"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Public"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Password protected"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Anyone can see the course once it is published. It moves to draft until you publish it again."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Anyone can see the course once it is published."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Listed in the catalog, but visitors need the password to see the details and to enroll or buy. Enrolled students never need it."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Hidden from the catalog right away. Only admins, its instructors and enrolled students can open it. Add students manually."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Anyone can read the lessons without enrolling or logging in. Taking quizzes and saving progress still need enrollment."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Paid courses cannot be public."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Only available when Visibility is set to Public."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "URL slug"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Visibility"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Course password"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Enter a password. The course keeps its current visibility until you do."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Public course"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Total duration"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Hours"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Minutes"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Leave at 0 to add up the lesson video durations automatically."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Maximum students (0 = unlimited)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Course progression"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Step by step locks each lesson and quiz until the previous one is completed."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Site default (step by step)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Site default (free order)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Free order"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Prerequisite courses"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Students must complete these courses before they can enroll. Type at least two characters to search."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Featured course"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Featured courses can be shown with the Course Grid block."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Co-instructors"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Type at least two characters to search users. Co-instructors can edit this course and see its students."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Pricing"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Free — anyone with an account can enroll"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Paid — students buy the course"
+msgstr ""
+
+#. translators: %s: currency symbol
+#: assets/build/builder.js:1
+#, js-format
+msgid "Regular price (%s)"
+msgstr ""
+
+#. translators: %s: currency symbol
+#: assets/build/builder.js:1
+#, js-format
+msgid "Sale price (%s)"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Leave 0 for no sale."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Linked to product"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Edit product"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Create a hidden WooCommerce product for this course so it can be bought through the WooCommerce checkout."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "WooCommerce product created."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Create product"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Course published."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Course saved as draft."
+msgstr ""
+
+#. translators: %s: date and time
+#: assets/build/builder.js:1
+#, js-format
+msgid "Course scheduled for %s."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Schedule cancelled. The course is now a draft."
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Saving…"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Unsaved changes"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Saved"
+msgstr ""
+
+#. translators: %s: date and time
+#: assets/build/builder.js:1
+#, js-format
+msgid "Scheduled: %s"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Unpublish"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Publish now"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Awaiting review"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Submit for review"
+msgstr ""
+
+#: assets/build/builder.js:1
+msgid "Builder sections"
+msgstr ""
+
+#: assets/js/checkout.js:99
+msgid "Stripe could not be loaded."
+msgstr ""
+
+#: assets/js/checkout.js:143
+msgid "Payment received. Finishing your order…"
+msgstr ""
+
+#: assets/js/checkout.js:156
+msgid "PayPal could not be loaded."
+msgstr ""
+
+#: assets/js/checkout.js:176
+msgid "Payment approved. Finishing your order…"
+msgstr ""
+
+#: assets/js/checkout.js:182
+msgid "PayPal could not process the payment. Please try again."
+msgstr ""
+
+#: assets/js/checkout.js:227
+msgid "Finishing your order…"
+msgstr ""
+
+#: assets/js/frontend.js:154
+msgid "You are enrolled! Redirecting…"
+msgstr ""
+
+#. translators: 1: attempts left, 2: attempts allowed
+#: assets/js/frontend.js:372
+#, js-format
+msgid "%1$d of %2$d left"
+msgstr ""
+
+#: assets/js/frontend.js:376
+msgid "No attempts left"
+msgstr ""
+
+#. translators: 1: question number, 2: total questions
+#: assets/js/frontend.js:519
+#, js-format
+msgid "Question %1$d of %2$d"
+msgstr ""
+
+#. translators: 1: current page, 2: total pages
+#: assets/js/frontend.js:520
+#, js-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#. translators: %s: points
+#: assets/js/frontend.js:548
+#, js-format
+msgid "(%s pts)"
+msgstr ""
+
+#. translators: %d: blank number
+#: assets/js/frontend.js:604
+#, js-format
+msgid "Blank %d"
+msgstr ""
+
+#: assets/js/frontend.js:620
+msgid "Check answer"
+msgstr ""
+
+#: assets/js/frontend.js:635
+msgid "Correct!"
+msgstr ""
+
+#: assets/js/frontend.js:635
+msgid "Not quite."
+msgstr ""
+
+#. translators: %d: number of unanswered questions
+#: assets/js/frontend.js:682
+#, js-format
+msgid "You have %d unanswered question. Submit anyway?"
+msgid_plural "You have %d unanswered questions. Submit anyway?"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/frontend.js:718
+msgid "Submitted. Waiting for review."
+msgstr ""
+
+#: assets/js/frontend.js:719
+msgid "Some answers are graded by your instructor. Your final score appears here once they are reviewed."
+msgstr ""
+
+#: assets/js/frontend.js:724
+msgid "Congratulations, you passed!"
+msgstr ""
+
+#: assets/js/frontend.js:724
+msgid "You did not pass this time."
+msgstr ""
+
+#. translators: 1: score, 2: maximum score, 3: pass mark percent
+#: assets/js/frontend.js:725
+#, js-format
+msgid "Score: %1$s of %2$s points. Pass mark: %3$d%%."
+msgstr ""
+
+#. translators: %s: the student's answer
+#: assets/js/frontend.js:734
+#, js-format
+msgid "Your answer: %s"
+msgstr ""
+
+#. translators: %s: the correct answer
+#: assets/js/frontend.js:736
+#, js-format
+msgid "Correct answer: %s"
+msgstr ""
+
+#. translators: 1: points earned, 2: maximum points
+#: assets/js/frontend.js:738
+#, js-format
+msgid "%1$s / %2$s points"
+msgstr ""
+
+#: assets/js/frontend.js:740
+msgid "Feedback: "
+msgstr ""
+
+#: assets/js/frontend.js:751
+msgid "Back to quiz"
+msgstr ""
+
+#: assets/js/frontend.js:761
+msgid "Next lesson"
+msgstr ""
+
+#: assets/js/frontend.js:776
+msgid "(no answer)"
+msgstr ""
+
+#: assets/js/frontend.js:1023
+msgid "Open lesson"
+msgstr ""
+
+#: blocks/cart/block.json
+msgctxt "block title"
+msgid "LMS Cart"
+msgstr ""
+
+#: blocks/cart/block.json
+msgctxt "block description"
+msgid "Cart page for courses students want to buy."
+msgstr ""
+
+#: blocks/cart/block.json
+msgctxt "block keyword"
+msgid "cart"
+msgstr ""
+
+#: blocks/cart/block.json
+#: blocks/checkout/block.json
+msgctxt "block keyword"
+msgid "checkout"
+msgstr ""
+
+#: blocks/cart/block.json
+#: blocks/checkout/block.json
+#: blocks/course-grid/block.json
+#: blocks/dashboard/block.json
+#: blocks/instructor-registration/block.json
+#: blocks/login/block.json
+#: blocks/register/block.json
+msgctxt "block keyword"
+msgid "lms"
+msgstr ""
+
+#: blocks/checkout/block.json
+msgctxt "block title"
+msgid "LMS Checkout"
+msgstr ""
+
+#: blocks/checkout/block.json
+msgctxt "block description"
+msgid "Checkout page for buying courses."
+msgstr ""
+
+#: blocks/checkout/block.json
+msgctxt "block keyword"
+msgid "payment"
+msgstr ""
+
+#: blocks/course-grid/block.json
+msgctxt "block title"
+msgid "Course Grid"
+msgstr ""
+
+#: blocks/course-grid/block.json
+msgctxt "block description"
+msgid "Shows a grid of courses with optional filters."
+msgstr ""
+
+#: blocks/course-grid/block.json
+msgctxt "block keyword"
+msgid "courses"
+msgstr ""
+
+#: blocks/course-grid/block.json
+msgctxt "block keyword"
+msgid "grid"
+msgstr ""
+
+#: blocks/curriculum/block.json
+msgctxt "block title"
+msgid "Course Curriculum"
+msgstr ""
+
+#: blocks/curriculum/block.json
+msgctxt "block description"
+msgid "Accordion of topics, lessons and quizzes for a course."
+msgstr ""
+
+#: blocks/curriculum/block.json
+msgctxt "block keyword"
+msgid "curriculum"
+msgstr ""
+
+#: blocks/curriculum/block.json
+msgctxt "block keyword"
+msgid "lessons"
+msgstr ""
+
+#: blocks/curriculum/block.json
+#: blocks/enroll-button/block.json
+msgctxt "block keyword"
+msgid "course"
+msgstr ""
+
+#: blocks/dashboard/block.json
+msgctxt "block title"
+msgid "LMS Dashboard"
+msgstr ""
+
+#: blocks/dashboard/block.json
+msgctxt "block description"
+msgid "Student and instructor dashboard."
+msgstr ""
+
+#: blocks/dashboard/block.json
+msgctxt "block keyword"
+msgid "dashboard"
+msgstr ""
+
+#: blocks/dashboard/block.json
+msgctxt "block keyword"
+msgid "student"
+msgstr ""
+
+#: blocks/enroll-button/block.json
+msgctxt "block title"
+msgid "Course Enroll Box"
+msgstr ""
+
+#: blocks/enroll-button/block.json
+msgctxt "block description"
+msgid "Price, enroll/buy button and course facts for a course."
+msgstr ""
+
+#: blocks/enroll-button/block.json
+msgctxt "block keyword"
+msgid "enroll"
+msgstr ""
+
+#: blocks/enroll-button/block.json
+msgctxt "block keyword"
+msgid "buy"
+msgstr ""
+
+#: blocks/instructor-registration/block.json
+msgctxt "block title"
+msgid "Instructor Registration"
+msgstr ""
+
+#: blocks/instructor-registration/block.json
+msgctxt "block description"
+msgid "Form for users to apply to become an instructor."
+msgstr ""
+
+#: blocks/instructor-registration/block.json
+msgctxt "block keyword"
+msgid "instructor"
+msgstr ""
+
+#: blocks/instructor-registration/block.json
+#: blocks/register/block.json
+msgctxt "block keyword"
+msgid "register"
+msgstr ""
+
+#: blocks/login/block.json
+msgctxt "block title"
+msgid "LMS Sign In"
+msgstr ""
+
+#: blocks/login/block.json
+msgctxt "block description"
+msgid "Front-end login, lost password and reset password form."
+msgstr ""
+
+#: blocks/login/block.json
+msgctxt "block keyword"
+msgid "login"
+msgstr ""
+
+#: blocks/login/block.json
+#: blocks/register/block.json
+msgctxt "block keyword"
+msgid "account"
+msgstr ""
+
+#: blocks/register/block.json
+msgctxt "block title"
+msgid "LMS Sign Up"
+msgstr ""
+
+#: blocks/register/block.json
+msgctxt "block description"
+msgid "Front-end student registration form."
+msgstr ""
